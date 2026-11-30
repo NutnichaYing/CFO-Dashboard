@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28 02:49:53 BKK",
+  "last_updated": "2026-11-30 14:03:05 BKK",
   "rate": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "buying": 0,
     "selling": 0,
     "mid": 0,
@@ -9,10 +9,31 @@
   },
   "news": [
     {
-      "title": "WHA puts focus on distribution centres",
-      "description": "SET-listed WHA Corporation, Thailand's largest developer of built-to-suit logistics facilities, is expanding its investments to build new distribution centres totalling more than 18 billion baht to su",
-      "date": "Fri, 27 Nov 2026 04:48:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3361894/wha-puts-focus-on-distribution-centres",
+      "title": "Thai stock exchange tightens short-selling rule to curb volatility",
+      "description": "Thailand's ⁠main ⁠stock exchange will temporarily ​require short-sell orders to be priced ​above the last traded &zwnj;price till the end of the year, a move to curb market volatility triggered by a g",
+      "date": "Mon, 30 Nov 2026 12:36:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3363691/thai-stock-exchange-tightens-shortselling-rule-to-curb-volatility",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi",
+      "description": "HANOI - ⁠A ⁠joint venture ​between Vietnam's Geleximco Group and Chinese ​automaker Chery &zwnj;Automobile has launched a new automobile plant and broken ground on semiconductor and robotics manufactu",
+      "date": "Mon, 30 Nov 2026 09:41:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3363620/vietnamchina-jv-launches-automobile-factory-starts-building-chip-robotics-plants-near-hanoi",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Regulator tightens controls for drones, humanoid robots",
+      "description": "The National Broadcasting and Telecommunications Commission (NBTC) is clarifying drone regulations and developing the country's first regulatory guidelines for humanoid robots.",
+      "date": "Mon, 30 Nov 2026 08:10:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3363534/regulator-tightens-controls-for-drones-humanoid-robots",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Listed firms' profits rise nearly 30% over 9 months",
+      "description": "The net profit of companies on the Stock Exchange of Thailand (SET) jumped nearly 30% year-on-year during the first nine months of 2026 to 1.18 trillion baht, with businesses in industrial and service",
+      "date": "Mon, 30 Nov 2026 04:42:00 +0700",
+      "link": "https://www.bangkokpost.com/business/investment/3363499/listed-firms-profits-rise-nearly-30-over-9-months",
       "source": "Bangkok Post Business"
     }
   ],
@@ -22,6 +43,16 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMixgZBVV95cUxQeHlDTjhGNkNZZTJiZlRDSjAxd0hMMUF1NTJDd19sYlBXX0RuajU5QWdnWi1PTkRMaVBpNGV5djFEQzZLTzEwZ2VYeDhuTnZiUXUyY0MzX1FmVTlVOUtIcXpobjFkRFM1SVZVckdTNEtseFVXTkdnZ09VdjB6NGkyS2k4blMyejRhQVM1UEIzZ3ZCVzJPVnpqRkdMMlo5RmpfQ2I4Tm9IQzlrRFQ5aTFfOVlmVWdheDdtSz",
       "date": "Wed, 11 Nov 2026 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMixgZBVV95cUxQeHlDTjhGNkNZZTJiZlRDSjAxd0hMMUF1NTJDd19sYlBXX0RuajU5QWdnWi1PTkRMaVBpNGV5djFEQzZLTzEwZ2VYeDhuTnZiUXUyY0MzX1FmVTlVOUtIcXpobjFkRFM1SVZVckdTNEtseFVXTkdnZ09VdjB6NGkyS2k4blMyejRhQVM1UEIzZ3ZCVzJPVnpqRkdMMlo5RmpfQ2I4Tm9IQzlrRFQ5aTFfOVlmVWdheDdtSzRoLUFCbEhUWHdpZmE2YmpQSEtTSUpZYWo3TXlfTGNvYzRkV1JtWkNuRU1Qek5qRksxaUNjdjhROERsTWJhVkJwSjEtQmljbFd6dzVWLW9LcXJTWTRoTmlkYmlBUGpXTEdPUnB0bHc4S3pwVEpLNW8tdzl1WDVoa0pXRURWVDY3MHBmRkNfcmNtbm91NWQwdTZjVEp1QlVaV3J2VkM1UUZiWHV3X01Nc3EzOE1iUmFDbmhNRXhKOVZVb09ZOWo4dVRwMVpZa2xCYXU0dFdNaG40WHR5ZXdPY1Vqc3FvZmZ2ajJ0REVSNDRJLVpVOTlRNTFUbW1OZ29QWXgwaWtmWnF5Q1FtWXhKenNhWnV3b2pmczV3eGxZd0Q2YU9VRXctTGxqM3ZrQVdPZVU4R0RER01tUXYtMDhOOGdZT1ZTS3JKVWRwWEtGUjZONUZ3cVpxZzhGaHFxcVFkeFF6M0xRYTFxazg3V1BFbFcwM2xzNmgyVklDcGowUnlycF9rbkRmNkRzcUNkbF9rQUI3UGFLdVBxYnpjR05aNnBCTjdVUUJLWGlHQnpMVVRGLUxsZndVWVdKSm1jb0J3d0dhTnc1NlFoQVNtNk41Tk8tYXFJLUhVT1BrS3FKNkQ0VC15ZmIwc0hOUXh0Zk5mREtmSko5LVRWVjYySWt0RFNKX29ZZkZWUjVmZGl3U0VNSVRPVTF0OWpObV9UVW10WmdOWDlTLVJvSDQ0RTY1bDJOLTNlZmNMckMwVkFkSzJwNE5NQ0I4Y3pMNXNTSWNXbzlfN19DbTZJMUsyWW54NFpPOERzYmRoMVQ3b0ViYWV1T0JDeXlURE5fUFEzOS1pUWgzRlp4U0UzS2w3UGd6TDFCR3Vn?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNEX ยกระดับ “TRUSTED BY SYNNEX” เปิดระบบสมาชิกดูแลหลังการขายครบวงจร - ข่าวหุ้นธุรกิจออนไลน์",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE41RElXb09qV2xEbHp5QjV6WHJ6VFEzeWY5em5WZUJWUkpsRWlGMGJGTGVfU09tc3lYS1g3bV8yYUY2OURTZjlWTg?oc=5\" target=\"_blank\">SYNEX ยกระดับ “TRUSTED BY SYNNEX” เปิดระบบสมาชิกดูแลหลังการขายครบวงจร</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ข่าวหุ้นธุรกิจออนไลน์<",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41RElXb09qV2xEbHp5QjV6WHJ6VFEzeWY5em5WZUJWUkpsRWlGMGJGTGVfU09tc3lYS1g3bV8yYUY2OURTZjlWTg?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -38,30 +69,30 @@
       "priority": 5
     },
     {
-      "title": "SYNEX กางแผนปี 70 ชู AI-Cloud ขับเคลื่อนธุรกิจ ยกระดับไอทีครบวงจร - ข่าวหุ้นธุรกิจออนไลน์",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5\" target=\"_blank\">SYNEX กางแผนปี 70 ชู AI-Cloud ขับเคลื่อนธุรกิจ ยกระดับไอทีครบวงจร</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ข่าวหุ้นธุรกิจออนไลน์<",
-      "date": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5",
+      "title": "Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้าหมาย 26 บาท - efinanceThai",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5\" target=\"_blank\">Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้า",
+      "date": "Tue, 17 Jun 2025 18:44:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
       "priority": 5
     },
     {
-      "title": "SYNEX คาดยอดขายโต รับอานิสงส์ Apple ออกสินค้าใหม่ - คงเป้ารายได้ปีนี้แตะ 5.3 หมื่นลบ. - efin.finance",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SWlV5RTJyekFYRGJpWmstVjdRVkFIN2Z4ZTB1b3NlQ1g3NVl3ZEVINmotdVdBYWdqRHJjZEg1Q3Z6RklGNmloY3M2ZDJlU1RGZTRsNHF3cUx1TVhCZ0pfdHNR?oc=5\" target=\"_blank\">SYNEX คาดยอดขายโต รับอานิสงส์ Apple ออกสินค้าใหม่ - คงเป้ารายได้ปีนี้แตะ 5.3 หมื่นลบ.</a>&nbsp;",
-      "date": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SWlV5RTJyekFYRGJpWmstVjdRVkFIN2Z4ZTB1b3NlQ1g3NVl3ZEVINmotdVdBYWdqRHJjZEg1Q3Z6RklGNmloY3M2ZDJlU1RGZTRsNHF3cUx1TVhCZ0pfdHNR?oc=5",
+      "title": "SYNEX เตรียมเปิดคลังขนสินค้า จัดลด-แลก แบบกระหน่ำ เต็มพื้นที่ “Synnex Clearance Sale 2023” วันที่ 24 - 25 พฤศจิกายน นี้ - Share2Trade",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygdBVV95cUxNLVRRYkRmcXJzNlYxUzRYQUp5dFk0el9ueGNiSlhkMU9ZQ3V4SWhUczI5Wjd1bHdTc2Rla1VINGh4cF9FTG1rUGRuei1wajRUYWdwWWFjaUxEUWFGa3VKZS13ZGJuWENOS2kwODJjTENpRGVMMG5YTzJiWk1Qclp5eWlCcGpfZHRmSXY5aTBocnh1azE1RWRreGlqNjZWSFE1a1hScXRUU1JKVVk4UTNVQmdRUjJlcEJzZ2",
+      "date": "Sun, 12 Nov 2023 15:46:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiygdBVV95cUxNLVRRYkRmcXJzNlYxUzRYQUp5dFk0el9ueGNiSlhkMU9ZQ3V4SWhUczI5Wjd1bHdTc2Rla1VINGh4cF9FTG1rUGRuei1wajRUYWdwWWFjaUxEUWFGa3VKZS13ZGJuWENOS2kwODJjTENpRGVMMG5YTzJiWk1Qclp5eWlCcGpfZHRmSXY5aTBocnh1azE1RWRreGlqNjZWSFE1a1hScXRUU1JKVVk4UTNVQmdRUjJlcEJzZ2VMRnVUZVdMb3FOWGVFR2oxXzVUd3FlS0pfejdxc21JUl9JekJpUVo1bjY5V2pMdS1rbGZqbGhwQVJMbGM5MkQ1Wnc1cjVmeWhtR2NpV0pyS2oyWkJrek5ra3RyVFZ3Q0E5OGZKVk9EWXAwalNtMmNEdFpMRW5XWGlKQTRyUXZhcU12OW1LazM4dmtCTnEwTmFfY24yLXVaZWNJVGI2SWdGRE5IVHN4Tm9BV3VteXdZZHRlY2xBMDZRU08xYk1BamtUSWpwdDFSTmVQdVZBdlg0dHU3dkVMZS1zTC1pbU1fSHdNYjR1dGpodmFTTHZiVXNYX2FLT0E4bmlBMzV6eWpad0Q0R1p6cXVrampVaC1KQmpSaTVEYXgydVZ2aTNrZUVrQWZOTWt0Z2E1ams4LVRlcV80NGJwUmlsMjkxRHdzMVduWmtyTU9nd29Ec21lOWdiM3YwX0tLM1RBX0JBdFI1MGlZVlYzRlZQZWNlazJNdGN5a0NVdVJqRU9Sc0VmQzNSQWc3aHV1c3RoV1p5OW00OXpDdExpU0s3TS1YVmtVdnI5Y0h4eUlPZGVMb0h4TUhPd0ZIM2NuTWtfbG5oeFNnUUdiWnZlQnFsR3kxSGEtZVB4eFlaRWN2WXhyR1NvRE5xeURLT0I5WlJJY0JGUmJVS1YyOFhUQVR0MzJOX0lOTnhPX0RRRG1LaE50RkRta2psbEx2bnd6OTNldTdTNzJNUG1KYk1mTjdYb0FKa1k2X2thYlZQZ29DdFZfUFV0VHBzTnlLZUdhc0RuU1BkZXVPR2Z4X1psblVDc0RxTDFWcWdhRjVIY2daNGFuMUl3R0hzME9SdFlrSHUxQktua21GWFpxWXQ1Y0ViS1I0Rldld2tJTFNPTXBmN1ZWN2IyTjlRTEtMV2JncHBrLUtJTmIyYzdJUEdreWlZRGplcGo3WmJtSDE3ckh5TC13YkVqTE1DQnloZ05HdkNBR2RuSEpoVU02Mm9MbURXOHdDSFktcGs2aWVWdjFkdkNmR2ZUaENBeHQzdFpDZlpuZVdvSFJn?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
       "priority": 5
     },
     {
-      "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1 - RYT9",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">R",
-      "date": "Fri, 08 Aug 2025 03:25:42 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5",
+      "title": "ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน? - Brand Inside",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5\" target=\"_blank\">ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน?</a>",
+      "date": "Mon, 16 Aug 2021 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -98,10 +129,20 @@
       "priority": 5
     },
     {
-      "title": "สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem - posttoday",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5\" target=\"_blank\">สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</fo",
-      "date": "Mon, 17 Apr 2023 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5",
+      "title": "SYNEX กางแผนปี 70 ชู AI-Cloud ขับเคลื่อนธุรกิจ ยกระดับไอทีครบวงจร - ข่าวหุ้นธุรกิจออนไลน์",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5\" target=\"_blank\">SYNEX กางแผนปี 70 ชู AI-Cloud ขับเคลื่อนธุรกิจ ยกระดับไอทีครบวงจร</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ข่าวหุ้นธุรกิจออนไลน์<",
+      "date": "Fri, 11 Sep 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024” - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
+      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -112,6 +153,16 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5\" target=\"_blank\">ซินเน็คขนทัพสินค้า “Trusted By Synnex” จากแบรนด์ไอทีชั้นนำ บุกงาน TME 2024 ย้",
       "date": "Sat, 10 Feb 2024 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5\" target=\"_blank\">สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</fo",
+      "date": "Mon, 17 Apr 2023 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -178,10 +229,10 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 28/11/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] WHA puts focus on distribution centres",
+  "claude_prompt": "CFO FX Brief 30/11/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Thai stock exchange tightens short-selling rule to curb volatility\n- [Bangkok Post Business] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi\n- [Bangkok Post Business] Regulator tightens controls for drones, humanoid robots\n- [Bangkok Post Business] Listed firms' profits rise nearly 30% over 9 months",
   "stats": {
-    "fx_news_count": 1,
-    "synnex_news_count": 16,
+    "fx_news_count": 4,
+    "synnex_news_count": 19,
     "data_sources": [
       "Bangkok Post Business",
       "Google News TH",
