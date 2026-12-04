@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04 11:53:27 BKK",
+  "last_updated": "2026-12-05 02:38:30 BKK",
   "rate": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "buying": 0,
     "selling": 0,
     "mid": 0,
@@ -9,18 +9,11 @@
   },
   "news": [
     {
-      "title": "Hospital gets B1.2bn sustainable loan",
-      "description": "Bank of Ayudhya (Krungsri) has successfully extended a 1.2-billion-baht green loan facility to Bangkok Dusit Medical Services Plc (BDMS) to support its investment in the Samitivej International Childr",
-      "date": "Fri, 04 Dec 2026 05:22:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3366090/hospital-gets-b12bn-sustainable-loan",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Agency redesigns mascot  to tout deposit protection",
-      "description": "The Deposit Protection Agency (DPA) has launched a redesigned version of its mascot \"Nong Pokpong\", while it applies a generative artificial intelligence (AI) chatbot to enhance convenience for deposi",
-      "date": "Fri, 04 Dec 2026 05:10:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3366220/agency-redesigns-mascot-to-tout-deposit-protection",
-      "source": "Bangkok Post Business"
+      "title": "ไม่สามารถดึงข่าวอัตโนมัติได้",
+      "description": "กรุณาตรวจสอบข่าว FX จาก Reuters หรือ Bangkok Post",
+      "date": "2026-12-05 02:38",
+      "link": "https://www.reuters.com/markets/currencies/",
+      "source": "Manual"
     }
   ],
   "synnex_news": [
@@ -55,16 +48,6 @@
       "priority": 5
     },
     {
-      "title": "Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้าหมาย 26 บาท - efinanceThai",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5\" target=\"_blank\">Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้า",
-      "date": "Tue, 17 Jun 2025 18:44:10 GMT",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
       "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1 - RYT9",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">R",
       "date": "Fri, 08 Aug 2025 03:25:42 GMT",
@@ -85,10 +68,10 @@
       "priority": 5
     },
     {
-      "title": "ซินเน็คฯ ร่วมผลักดันอุตสาหกรรมเกมในประเทศไทย เป็นผู้สนับสนุนหลัก Thailand Game Show 2024 Presented by Synnex - posttoday",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZlBZRng4c1FnMGUyYmZlcmhZdTBfY1pjWmhhWFdFSlFfNDRfZlJXNi1xTHRIMkx5QWJfNk5VdkpINEl2ZV8tcUwzNkljdGtFQ2M5WFNVT0RkVkRK?oc=5\" target=\"_blank\">ซินเน็คฯ ร่วมผลักดันอุตสาหกรรมเกมในประเทศไทย เป็นผู้สนับสนุนหลัก Thailand Game Show 2024 Presented by S",
-      "date": "Sat, 17 Aug 2024 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZlBZRng4c1FnMGUyYmZlcmhZdTBfY1pjWmhhWFdFSlFfNDRfZlJXNi1xTHRIMkx5QWJfNk5VdkpINEl2ZV8tcUwzNkljdGtFQ2M5WFNVT0RkVkRK?oc=5",
+      "title": "สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5\" target=\"_blank\">สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</fo",
+      "date": "Mon, 17 Apr 2023 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -109,36 +92,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5\" target=\"_blank\">SYNEX กางแผนปี 70 ชู AI-Cloud ขับเคลื่อนธุรกิจ ยกระดับไอทีครบวงจร</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ข่าวหุ้นธุรกิจออนไลน์<",
       "date": "Fri, 11 Sep 2026 07:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
-      "title": "ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024” - posttoday",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
-      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
-      "title": "ซินเน็คขนทัพสินค้า “Trusted By Synnex” จากแบรนด์ไอทีชั้นนำ บุกงาน TME 2024 ย้ำความแข็งแกร่งนัมเบอร์วันไอทีดิสทริบิวเตอร์ - Thaimobilecenter",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5\" target=\"_blank\">ซินเน็คขนทัพสินค้า “Trusted By Synnex” จากแบรนด์ไอทีชั้นนำ บุกงาน TME 2024 ย้",
-      "date": "Sat, 10 Feb 2024 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
-      "title": "สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem - posttoday",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5\" target=\"_blank\">สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</fo",
-      "date": "Mon, 17 Apr 2023 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -215,14 +168,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 04/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Hospital gets B1.2bn sustainable loan\n- [Bangkok Post Business] Agency redesigns mascot  to tout deposit protection",
+  "claude_prompt": "CFO FX Brief 05/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Manual] ไม่สามารถดึงข่าวอัตโนมัติได้",
   "stats": {
-    "fx_news_count": 2,
-    "synnex_news_count": 19,
+    "fx_news_count": 1,
+    "synnex_news_count": 15,
     "data_sources": [
-      "Google News TH",
-      "Bangkok Post Business",
-      "Google News EN"
+      "Google News EN",
+      "Manual",
+      "Google News TH"
     ]
   }
 }
