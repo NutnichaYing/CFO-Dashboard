@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 17:19:10 BKK",
+  "last_updated": "2026-12-08 20:59:21 BKK",
   "rate": {
     "date": "2026-12-08",
     "buying": 0,
@@ -8,6 +8,13 @@
     "source": "Unavailable - Please check BOT website"
   },
   "news": [
+    {
+      "title": "Encryption fears: Is bitcoin facing an existential threat?",
+      "description": "LONDON - Bitcoin has plunged in recent days on fears that advances in artificial intelligence could eventually crack the cryptography protecting the world&rsquo;s best-known cryptocurrency, potentiall",
+      "date": "Tue, 08 Dec 2026 17:45:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat",
+      "source": "Bangkok Post Business"
+    },
     {
       "title": "Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast",
       "description": "Myanmar's economy ⁠will ⁠grow just 1% this fiscal ​year, the World Bank said on Tuesday, cutting its forecast ​as fuel costs, inflation &zwnj;and foreign-exchange shortages add to the pressures on bus",
@@ -215,14 +222,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 08/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast\n- [Bangkok Post Business] PTT showcases energy innovation at Bangkok flower exhibition",
+  "claude_prompt": "CFO FX Brief 08/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Encryption fears: Is bitcoin facing an existential threat?\n- [Bangkok Post Business] Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast\n- [Bangkok Post Business] PTT showcases energy innovation at Bangkok flower exhibition",
   "stats": {
-    "fx_news_count": 2,
+    "fx_news_count": 3,
     "synnex_news_count": 19,
     "data_sources": [
-      "Bangkok Post Business",
       "Google News TH",
-      "Google News EN"
+      "Google News EN",
+      "Bangkok Post Business"
     ]
   }
 }
