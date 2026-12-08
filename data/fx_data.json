@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 07:22:34 BKK",
+  "last_updated": "2026-12-08 17:19:10 BKK",
   "rate": {
     "date": "2026-12-08",
     "buying": 0,
@@ -9,11 +9,18 @@
   },
   "news": [
     {
-      "title": "ไม่สามารถดึงข่าวอัตโนมัติได้",
-      "description": "กรุณาตรวจสอบข่าว FX จาก Reuters หรือ Bangkok Post",
-      "date": "2026-12-08 07:22",
-      "link": "https://www.reuters.com/markets/currencies/",
-      "source": "Manual"
+      "title": "Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast",
+      "description": "Myanmar's economy ⁠will ⁠grow just 1% this fiscal ​year, the World Bank said on Tuesday, cutting its forecast ​as fuel costs, inflation &zwnj;and foreign-exchange shortages add to the pressures on bus",
+      "date": "Tue, 08 Dec 2026 14:06:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3368585/fuel-costs-and-conflict-weigh-on-myanmar-as-world-bank-cuts-growth-forecast",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "PTT showcases energy innovation at Bangkok flower exhibition",
+      "description": "PTT is showcasing the agricultural applications of cold energy utilization in agriculture, using cold energy recovered from LNG regasification, alongside advances in underwater robotics at this year's",
+      "date": "Tue, 08 Dec 2026 10:32:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3366444/ptt-showcases-energy-innovation-at-bangkok-flower-exhibition",
+      "source": "Bangkok Post Business"
     }
   ],
   "synnex_news": [
@@ -208,12 +215,12 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 08/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Manual] ไม่สามารถดึงข่าวอัตโนมัติได้",
+  "claude_prompt": "CFO FX Brief 08/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast\n- [Bangkok Post Business] PTT showcases energy innovation at Bangkok flower exhibition",
   "stats": {
-    "fx_news_count": 1,
+    "fx_news_count": 2,
     "synnex_news_count": 19,
     "data_sources": [
-      "Manual",
+      "Bangkok Post Business",
       "Google News TH",
       "Google News EN"
     ]
