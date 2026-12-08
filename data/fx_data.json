@@ -1,13 +1,27 @@
 {
-  "last_updated": "2026-12-08 22:00:36 BKK",
+  "last_updated": "2026-12-09 05:15:26 BKK",
   "rate": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "buying": 0,
     "selling": 0,
     "mid": 0,
     "source": "Unavailable - Please check BOT website"
   },
   "news": [
+    {
+      "title": "Industry calls for measures to improve access to lending",
+      "description": "The Federation of Thai Industries (FTI) is calling on the government to introduce measures to improve access to auto loans alongside its proposed old car trade-in scheme, saying tighter lending condit",
+      "date": "Wed, 09 Dec 2026 04:42:00 +0700",
+      "link": "https://www.bangkokpost.com/business/motoring/3368984/industry-calls-for-measures-to-improve-access-to-lending",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "ThaiBev to invest B7.5bn next year",
+      "description": "Thai Beverage Plc (ThaiBev) plans to invest 7.5 billion baht in 2027, with the bulk of the investment going to expanding production capacity for non-alcoholic beverages (NAB), while its food business",
+      "date": "Wed, 09 Dec 2026 04:34:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3368824/thaibev-to-invest-b75bn-next-year",
+      "source": "Bangkok Post Business"
+    },
     {
       "title": "Encryption fears: Is bitcoin facing an existential threat?",
       "description": "LONDON - Bitcoin has plunged in recent days on fears that advances in artificial intelligence could eventually crack the cryptography protecting the world&rsquo;s best-known cryptocurrency, potentiall",
@@ -20,13 +34,6 @@
       "description": "Myanmar's economy ⁠will ⁠grow just 1% this fiscal ​year, the World Bank said on Tuesday, cutting its forecast ​as fuel costs, inflation &zwnj;and foreign-exchange shortages add to the pressures on bus",
       "date": "Tue, 08 Dec 2026 14:06:00 +0700",
       "link": "https://www.bangkokpost.com/business/general/3368585/fuel-costs-and-conflict-weigh-on-myanmar-as-world-bank-cuts-growth-forecast",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "PTT showcases energy innovation at Bangkok flower exhibition",
-      "description": "PTT is showcasing the agricultural applications of cold energy utilization in agriculture, using cold energy recovered from LNG regasification, alongside advances in underwater robotics at this year's",
-      "date": "Tue, 08 Dec 2026 10:32:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3366444/ptt-showcases-energy-innovation-at-bangkok-flower-exhibition",
       "source": "Bangkok Post Business"
     }
   ],
@@ -76,6 +83,16 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5\" target=\"_blank\">ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน?</a>",
       "date": "Mon, 16 Aug 2021 07:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1 - RYT9",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">R",
+      "date": "Fri, 08 Aug 2025 03:25:42 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -222,14 +239,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 08/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Encryption fears: Is bitcoin facing an existential threat?\n- [Bangkok Post Business] Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast\n- [Bangkok Post Business] PTT showcases energy innovation at Bangkok flower exhibition",
+  "claude_prompt": "CFO FX Brief 09/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Industry calls for measures to improve access to lending\n- [Bangkok Post Business] ThaiBev to invest B7.5bn next year\n- [Bangkok Post Business] Encryption fears: Is bitcoin facing an existential threat?\n- [Bangkok Post Business] Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast",
   "stats": {
-    "fx_news_count": 3,
-    "synnex_news_count": 19,
+    "fx_news_count": 4,
+    "synnex_news_count": 20,
     "data_sources": [
-      "Google News EN",
       "Bangkok Post Business",
-      "Google News TH"
+      "Google News TH",
+      "Google News EN"
     ]
   }
 }
