@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09 23:01:15 BKK",
+  "last_updated": "2026-12-10 00:29:34 BKK",
   "rate": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "buying": 0,
     "selling": 0,
     "mid": 0,
@@ -252,13 +252,13 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 09/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] US Fed expected to raise rates in battle against sustained inflation\n- [Bangkok Post Business] Industry calls for measures to improve access to lending\n- [Bangkok Post Business] ThaiBev to invest B7.5bn next year",
+  "claude_prompt": "CFO FX Brief 10/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] US Fed expected to raise rates in battle against sustained inflation\n- [Bangkok Post Business] Industry calls for measures to improve access to lending\n- [Bangkok Post Business] ThaiBev to invest B7.5bn next year",
   "stats": {
     "fx_news_count": 3,
     "synnex_news_count": 22,
     "data_sources": [
-      "Google News EN",
       "Google News TH",
+      "Google News EN",
       "Bangkok Post Business"
     ]
   }
