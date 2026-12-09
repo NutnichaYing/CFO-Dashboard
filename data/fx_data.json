@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 17:23:03 BKK",
+  "last_updated": "2026-12-09 23:01:15 BKK",
   "rate": {
     "date": "2026-12-09",
     "buying": 0,
@@ -106,6 +106,16 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZlBZRng4c1FnMGUyYmZlcmhZdTBfY1pjWmhhWFdFSlFfNDRfZlJXNi1xTHRIMkx5QWJfNk5VdkpINEl2ZV8tcUwzNkljdGtFQ2M5WFNVT0RkVkRK?oc=5\" target=\"_blank\">ซินเน็คฯ ร่วมผลักดันอุตสาหกรรมเกมในประเทศไทย เป็นผู้สนับสนุนหลัก Thailand Game Show 2024 Presented by S",
       "date": "Sat, 17 Aug 2024 07:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZlBZRng4c1FnMGUyYmZlcmhZdTBfY1pjWmhhWFdFSlFfNDRfZlJXNi1xTHRIMkx5QWJfNk5VdkpINEl2ZV8tcUwzNkljdGtFQ2M5WFNVT0RkVkRK?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNNEX ประกาศถือครองตลาด NINTENDO เป็นผู้จัดจำหน่ายในไทยอย่างเป็นทางการ ส่งซ่อม / เคลมที่ศูนย์ได้เลย - DroidSans",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBuWEs0MHowV1RIREZ6WDNHMmpESHJ2X3VQOC0zc2c3X0ZxXzhLb3JrM0tTVFVreWs5ZWJCbFFXWkNIdnlka0Q4S0JJQmxBUTNvcm0tMV9DcHA2UzdMX29NZ1lzbFFkWTZuU0o2S3hkWE8yQQ?oc=5\" target=\"_blank\">SYNNEX ประกาศถือครองตลาด NINTENDO เป็นผู้จัดจำหน่ายในไทยอย่างเป็นทางการ ส",
+      "date": "Thu, 23 Mar 2023 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuWEs0MHowV1RIREZ6WDNHMmpESHJ2X3VQOC0zc2c3X0ZxXzhLb3JrM0tTVFVreWs5ZWJCbFFXWkNIdnlka0Q4S0JJQmxBUTNvcm0tMV9DcHA2UzdMX29NZ1lzbFFkWTZuU0o2S3hkWE8yQQ?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -230,15 +240,25 @@
       "category": "general",
       "trusted": false,
       "priority": 6
+    },
+    {
+      "title": "SiS Distribution (Thailand) Public Company Limited (SIS.BK) stock price, news, quote and history - Yahoo Finance Singapore",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhdTFRQndiSldncFBKbzZDQ1psZTJ5bkxVME9uU2wxVkhsS1ZrLUhsSkJmT0hlbTB3ZF84Tm9LaHVEQzhOY2Zjb0VBOEFkemRWNlk2TA?oc=5\" target=\"_blank\">SiS Distribution (Thailand) Public Company Limited (SIS.BK) stock price, news, quote and history</a>&nbsp;&nbsp;<",
+      "date": "Sun, 21 May 2017 18:08:04 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhdTFRQndiSldncFBKbzZDQ1psZTJ5bkxVME9uU2wxVkhsS1ZrLUhsSkJmT0hlbTB3ZF84Tm9LaHVEQzhOY2Zjb0VBOEFkemRWNlk2TA?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
     }
   ],
   "claude_prompt": "CFO FX Brief 09/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] US Fed expected to raise rates in battle against sustained inflation\n- [Bangkok Post Business] Industry calls for measures to improve access to lending\n- [Bangkok Post Business] ThaiBev to invest B7.5bn next year",
   "stats": {
     "fx_news_count": 3,
-    "synnex_news_count": 20,
+    "synnex_news_count": 22,
     "data_sources": [
-      "Google News TH",
       "Google News EN",
+      "Google News TH",
       "Bangkok Post Business"
     ]
   }
