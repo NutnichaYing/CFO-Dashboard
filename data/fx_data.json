@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 02:01:45 BKK",
+  "last_updated": "2026-12-11 11:14:04 BKK",
   "rate": {
     "date": "2026-12-11",
     "buying": 0,
@@ -9,39 +9,223 @@
   },
   "news": [
     {
-      "title": "SEC reviews busy year in cybercrime enforcement",
-      "description": "The Securities and Exchange Commission (SEC) says it has stepped up enforcement efforts to prevent Thailand&rsquo;s capital market and digital asset businesses from being exploited for money launderin",
-      "date": "Thu, 10 Dec 2026 07:45:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3369734/sec-reviews-busy-year-in-cybercrime-enforcement",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Thai insurers prepare B10bn for debt purchases",
-      "description": "The insurance industry plans to contribute around 10 billion baht to a voluntary debt purchase scheme aimed at helping 500,000 to 600,000 policyholders affected by non-life insurer failures during the",
-      "date": "Thu, 10 Dec 2026 04:47:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3369759/thai-insurers-prepare-b10bn-for-debt-purchases",
+      "title": "BoT eyes greater regulatory powers",
+      "description": "The Bank of Thailand is studying amendments to the Financial Institutions Business Act to align its regulatory powers with its expanded role in addressing structural economic issues.",
+      "date": "Fri, 11 Dec 2026 05:44:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3370380/bot-eyes-greater-regulatory-powers",
       "source": "Bangkok Post Business"
     }
   ],
   "synnex_news": [
     {
-      "title": "Synnex Public Company (Thailand) — ยังไม่มีข่าวใหม่วันนี้",
-      "description": "ตรวจสอบข่าวล่าสุดได้ที่ SET หรือ ir.synnex.co.th",
-      "date": "2026-12-11 02:01",
-      "link": "https://www.set.or.th/th/market/product/stock/quote/SYNEX/price",
-      "source": "SET Official",
-      "category": "stock",
-      "trusted": true,
-      "priority": 1
+      "title": "SYNEX ยกระดับ “TRUSTED BY SYNNEX” เปิดระบบสมาชิกดูแลหลังการขายครบวงจร - ข่าวหุ้นธุรกิจออนไลน์",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE41RElXb09qV2xEbHp5QjV6WHJ6VFEzeWY5em5WZUJWUkpsRWlGMGJGTGVfU09tc3lYS1g3bV8yYUY2OURTZjlWTg?oc=5\" target=\"_blank\">SYNEX ยกระดับ “TRUSTED BY SYNNEX” เปิดระบบสมาชิกดูแลหลังการขายครบวงจร</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ข่าวหุ้นธุรกิจออนไลน์<",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41RElXb09qV2xEbHp5QjV6WHJ6VFEzeWY5em5WZUJWUkpsRWlGMGJGTGVfU09tc3lYS1g3bV8yYUY2OURTZjlWTg?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "ทันหุ้นออนไลน์. . คุยข่าวกับบ่าวแบงค์ (สุดหล่อ) 12 พฤศจิกายน 69\n\n#แบงค์สุดหล่อ #Thunhoon #หน้า1ทันหุ้น #SYNEX #BGRIM - Facebook",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgZBVV95cUxQeHlDTjhGNkNZZTJiZlRDSjAxd0hMMUF1NTJDd19sYlBXX0RuajU5QWdnWi1PTkRMaVBpNGV5djFEQzZLTzEwZ2VYeDhuTnZiUXUyY0MzX1FmVTlVOUtIcXpobjFkRFM1SVZVckdTNEtseFVXTkdnZ09VdjB6NGkyS2k4blMyejRhQVM1UEIzZ3ZCVzJPVnpqRkdMMlo5RmpfQ2I4Tm9IQzlrRFQ5aTFfOVlmVWdheDdtSz",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMixgZBVV95cUxQeHlDTjhGNkNZZTJiZlRDSjAxd0hMMUF1NTJDd19sYlBXX0RuajU5QWdnWi1PTkRMaVBpNGV5djFEQzZLTzEwZ2VYeDhuTnZiUXUyY0MzX1FmVTlVOUtIcXpobjFkRFM1SVZVckdTNEtseFVXTkdnZ09VdjB6NGkyS2k4blMyejRhQVM1UEIzZ3ZCVzJPVnpqRkdMMlo5RmpfQ2I4Tm9IQzlrRFQ5aTFfOVlmVWdheDdtSzRoLUFCbEhUWHdpZmE2YmpQSEtTSUpZYWo3TXlfTGNvYzRkV1JtWkNuRU1Qek5qRksxaUNjdjhROERsTWJhVkJwSjEtQmljbFd6dzVWLW9LcXJTWTRoTmlkYmlBUGpXTEdPUnB0bHc4S3pwVEpLNW8tdzl1WDVoa0pXRURWVDY3MHBmRkNfcmNtbm91NWQwdTZjVEp1QlVaV3J2VkM1UUZiWHV3X01Nc3EzOE1iUmFDbmhNRXhKOVZVb09ZOWo4dVRwMVpZa2xCYXU0dFdNaG40WHR5ZXdPY1Vqc3FvZmZ2ajJ0REVSNDRJLVpVOTlRNTFUbW1OZ29QWXgwaWtmWnF5Q1FtWXhKenNhWnV3b2pmczV3eGxZd0Q2YU9VRXctTGxqM3ZrQVdPZVU4R0RER01tUXYtMDhOOGdZT1ZTS3JKVWRwWEtGUjZONUZ3cVpxZzhGaHFxcVFkeFF6M0xRYTFxazg3V1BFbFcwM2xzNmgyVklDcGowUnlycF9rbkRmNkRzcUNkbF9rQUI3UGFLdVBxYnpjR05aNnBCTjdVUUJLWGlHQnpMVVRGLUxsZndVWVdKSm1jb0J3d0dhTnc1NlFoQVNtNk41Tk8tYXFJLUhVT1BrS3FKNkQ0VC15ZmIwc0hOUXh0Zk5mREtmSko5LVRWVjYySWt0RFNKX29ZZkZWUjVmZGl3U0VNSVRPVTF0OWpObV9UVW10WmdOWDlTLVJvSDQ0RTY1bDJOLTNlZmNMckMwVkFkSzJwNE5NQ0I4Y3pMNXNTSWNXbzlfN19DbTZJMUsyWW54NFpPOERzYmRoMVQ3b0ViYWV1T0JDeXlURE5fUFEzOS1pUWgzRlp4U0UzS2w3UGd6TDFCR3Vn?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "สุธิดา มงคลสุธี ไม่ใช่แค่เพียงลูกสาวท่านประธานแต่เป็นแม่ทัพหญิงแกร่งของ SYNNEX ผู้ปั้นยอดขายไอทีกว่า 40,000 ล้าน - Marketeer Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tQjRmVkRWUFlKWmV2TzFOZVEyS2NsaHF1VjNjeVFiZEJLQWtzZDVPa1NzRGE5VUpJc3F3NmtUamdMUzZUNE5nY20yTlAtc29SeGFmcA?oc=5\" target=\"_blank\">สุธิดา มงคลสุธี ไม่ใช่แค่เพียงลูกสาวท่านประธานแต่เป็นแม่ทัพหญิงแกร่งของ SYNNEX ผู้ปั้นยอดขายไอทีกว่า 40,000 ล้าน<",
+      "date": "Sat, 09 Aug 2025 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tQjRmVkRWUFlKWmV2TzFOZVEyS2NsaHF1VjNjeVFiZEJLQWtzZDVPa1NzRGE5VUpJc3F3NmtUamdMUzZUNE5nY20yTlAtc29SeGFmcA?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้าหมาย 26 บาท - efinanceThai",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5\" target=\"_blank\">Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้า",
+      "date": "Tue, 17 Jun 2025 18:44:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน? - Brand Inside",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5\" target=\"_blank\">ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน?</a>",
+      "date": "Mon, 16 Aug 2021 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1 - RYT9",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">R",
+      "date": "Fri, 08 Aug 2025 03:25:42 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ.ย.นี้ ห้ามพลาด ส่องไฮไลท์สินค้าสุดว้าวกับส่วนลดมากกว่า 90% - Thaimobilecenter",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ",
+      "date": "Wed, 16 Nov 2022 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024” - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
+      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNEX เตรียมจัดงานสุดยิ่งใหญ่แห่งปี “Synnex Partners Connect 2022” รวบรวมพาร์ทเนอร์ทั่วประเทศ อัพเดตกลยุทธ์และเทรนด์เทคโนโลยีที่ต้องจับตา - ThaiPR.NET",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kdTZ4b25WX3dyUHdzeUNBb1hNZU1DSlBRQktNWlprZXRhaDRXd2gyS1NGaHR3RTJvMlRrb0c5RGxseHJYUUlvYnl1ZFBYNEE?oc=5\" target=\"_blank\">SYNEX เตรียมจัดงานสุดยิ่งใหญ่แห่งปี “Synnex Partners Connect 2022” รวบรวมพาร์ทเนอร์ทั่วประเทศ อัพเดตกลยุทธ์และเทรนด์เทคโ",
+      "date": "Thu, 22 Sep 2022 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kdTZ4b25WX3dyUHdzeUNBb1hNZU1DSlBRQktNWlprZXRhaDRXd2gyS1NGaHR3RTJvMlRrb0c5RGxseHJYUUlvYnl1ZFBYNEE?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNEX กางแผนปี 70 ชู AI-Cloud ขับเคลื่อนธุรกิจ ยกระดับไอทีครบวงจร - ข่าวหุ้นธุรกิจออนไลน์",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5\" target=\"_blank\">SYNEX กางแผนปี 70 ชู AI-Cloud ขับเคลื่อนธุรกิจ ยกระดับไอทีครบวงจร</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ข่าวหุ้นธุรกิจออนไลน์<",
+      "date": "Fri, 11 Sep 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9scjV1dktUWkk5UmRnd0dVZFczR3FCejV0R3BnN0c2RmE4Tmp3S2F6OWJpenY3Q01JV1B5SjlVRENQbUJ0T1RKN1RaRQ?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "ซินเน็คฯ ร่วมผลักดันอุตสาหกรรมเกมในประเทศไทย เป็นผู้สนับสนุนหลัก Thailand Game Show 2024 Presented by Synnex - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZlBZRng4c1FnMGUyYmZlcmhZdTBfY1pjWmhhWFdFSlFfNDRfZlJXNi1xTHRIMkx5QWJfNk5VdkpINEl2ZV8tcUwzNkljdGtFQ2M5WFNVT0RkVkRK?oc=5\" target=\"_blank\">ซินเน็คฯ ร่วมผลักดันอุตสาหกรรมเกมในประเทศไทย เป็นผู้สนับสนุนหลัก Thailand Game Show 2024 Presented by S",
+      "date": "Sat, 17 Aug 2024 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZlBZRng4c1FnMGUyYmZlcmhZdTBfY1pjWmhhWFdFSlFfNDRfZlJXNi1xTHRIMkx5QWJfNk5VdkpINEl2ZV8tcUwzNkljdGtFQ2M5WFNVT0RkVkRK?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "ซินเน็คขนทัพสินค้า “Trusted By Synnex” จากแบรนด์ไอทีชั้นนำ บุกงาน TME 2024 ย้ำความแข็งแกร่งนัมเบอร์วันไอทีดิสทริบิวเตอร์ - Thaimobilecenter",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5\" target=\"_blank\">ซินเน็คขนทัพสินค้า “Trusted By Synnex” จากแบรนด์ไอทีชั้นนำ บุกงาน TME 2024 ย้",
+      "date": "Sat, 10 Feb 2024 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5\" target=\"_blank\">สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</fo",
+      "date": "Mon, 17 Apr 2023 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ gamescom asia x Thailand Game Show โชว์ศักยภาพ No.1 Gaming Distributor หนุนวงการเกมไทยสู่เวทีโลก - Online Station",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YVHV6c1B5RXdnNURVU3RETGdZUE5DOFR4R0ZTd1htS2VwMkIwYndSdm1ZODJzeXo3NmNyMjVlblJyb21jV2JIaVJPeWNLV3M1RnhuR0c4OHVPRGRsRXRDSG5PQQ?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ gamescom asia x Thailand Game Show โชว์ศักยภาพ No.1 Gaming D",
+      "date": "Sun, 10 Aug 2025 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YVHV6c1B5RXdnNURVU3RETGdZUE5DOFR4R0ZTd1htS2VwMkIwYndSdm1ZODJzeXo3NmNyMjVlblJyb21jV2JIaVJPeWNLV3M1RnhuR0c4OHVPRGRsRXRDSG5PQQ?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "Synnex (Thailand) Public Company Limited (SYNEX.BK) stock price, news, quote and history - Yahoo Finance Singapore",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwSlpWVmlGTWlEeHRpRWFpUUs2dUJpTHBxMktxajItSkZWZnoydTkwZVJPSjFxNks1cVBQUm5DSG5yeWZJSVNRLU9rbzZTU2MySDFVaUJzSQ?oc=5\" target=\"_blank\">Synnex (Thailand) Public Company Limited (SYNEX.BK) stock price, news, quote and history</a>&nbsp;&nbsp;<font",
+      "date": "Fri, 26 May 2017 15:13:12 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwSlpWVmlGTWlEeHRpRWFpUUs2dUJpTHBxMktxajItSkZWZnoydTkwZVJPSjFxNks1cVBQUm5DSG5yeWZJSVNRLU9rbzZTU2MySDFVaUJzSQ?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
+    },
+    {
+      "title": "Kittipong Prasobchokchaikul Joins Synnex Thailand as Head of Human Resources Operations - hrtoday.in",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTFhM3lnSXFNajBLb3ZENU1kcXpoVHhWWW54UDNKR3BpTU9EVnMxYlJ4bVRUOWNzY1E2amcwbWdFZkR3Wk1ucHM0ZWZIWHlnVkN3RzBXMTdSSzlLYl9NbXhFRXBHcXRmWTlRTTVpUmkySUUyRzdITEd3RzJ0cFlnX3BJTXd2RFJVZE5Gb2k4ZXBVVGZKZnh1S01KemNhSmxoY3cwUWhIZ2pGQ2c?oc=5\" target=\"_bla",
+      "date": "Thu, 02 May 2024 18:54:14 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTFhM3lnSXFNajBLb3ZENU1kcXpoVHhWWW54UDNKR3BpTU9EVnMxYlJ4bVRUOWNzY1E2amcwbWdFZkR3Wk1ucHM0ZWZIWHlnVkN3RzBXMTdSSzlLYl9NbXhFRXBHcXRmWTlRTTVpUmkySUUyRzdITEd3RzJ0cFlnX3BJTXd2RFJVZE5Gb2k4ZXBVVGZKZnh1S01KemNhSmxoY3cwUWhIZ2pGQ2c?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
+    },
+    {
+      "title": "Synnex (Thailand) - Automated Storage and Retrieval System | NTU Entrepreneurship Academy | NTU Singapore - Nanyang Technological University - NTU Singapore",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2gzQzlvZHFUbXUxY1BpbjZ2enQ0aXdnWGxOZVdVczFJMGVvWUlMNE5uVXZtR1lUZVc1akFMVU1CRDBJb0tXS0stZjZ4VHJRNkZtd1AtUkR6cDZiLVlONzdyUlJiR0Z5X0xDMU0wRXBMZW9fNmk4R0lZRm9LTGw0VV93dXpXN3I2MmJxSFdLa3VIczE4MzNVRE5yWjR2alVrWUFEay1xVFFoWHBhX1c1YllMQ3UySlE?oc",
+      "date": "Tue, 17 Nov 2020 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2gzQzlvZHFUbXUxY1BpbjZ2enQ0aXdnWGxOZVdVczFJMGVvWUlMNE5uVXZtR1lUZVc1akFMVU1CRDBJb0tXS0stZjZ4VHJRNkZtd1AtUkR6cDZiLVlONzdyUlJiR0Z5X0xDMU0wRXBMZW9fNmk4R0lZRm9LTGw0VV93dXpXN3I2MmJxSFdLa3VIczE4MzNVRE5yWjR2alVrWUFEay1xVFFoWHBhX1c1YllMQ3UySlE?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
+    },
+    {
+      "title": "HUAWEI eKit Joins Hands with Distribution Partners to Explore Unlimited Opportunities in Thailand SME market - Huawei Enterprise",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUExVWWNHMzNQeVNJMjMwWkVoMHkwdWtsTjVPOEpNaVptRTZMY3VnVVNYeWdjdnFJRGNrUk9BNTNOOWczOUhRcTVSM21DRU9uMW9nT1A5LU55aWVHRG5ScnI4aXBBY2xCaXAzZDc4ZnVIb0tUT1NwVjYyTWt3aTN5RnByUQ?oc=5\" target=\"_blank\">HUAWEI eKit Joins Hands with Distribution Partner",
+      "date": "Wed, 08 Nov 2023 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUExVWWNHMzNQeVNJMjMwWkVoMHkwdWtsTjVPOEpNaVptRTZMY3VnVVNYeWdjdnFJRGNrUk9BNTNOOWczOUhRcTVSM21DRU9uMW9nT1A5LU55aWVHRG5ScnI4aXBBY2xCaXAzZDc4ZnVIb0tUT1NwVjYyTWt3aTN5RnByUQ?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
+    },
+    {
+      "title": "Synnex opens Nintendo store at Siam Paragon - Bangkok Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1ZrSUpSYmtYOW1ucndKS0hDXzVHcHNrR3o5bjBLSUlmVE5lZEdwWWtoSnlxOUxwM3RSVldJNkxyTV9DV0w5NElUOFE0VEptZEd4bGV0a0VmcFBGZzhVS2FHOFc5TXQxYTROMC0wSGFZQXlIVkdybEwtLVVMRHMxb3RqYzF3Yk51NUhELU50WjhZOGJUcG85cW4ycmo?oc=5\" target=\"_blank\">Synnex opens Nin",
+      "date": "Wed, 27 Nov 2024 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1ZrSUpSYmtYOW1ucndKS0hDXzVHcHNrR3o5bjBLSUlmVE5lZEdwWWtoSnlxOUxwM3RSVldJNkxyTV9DV0w5NElUOFE0VEptZEd4bGV0a0VmcFBGZzhVS2FHOFc5TXQxYTROMC0wSGFZQXlIVkdybEwtLVVMRHMxb3RqYzF3Yk51NUhELU50WjhZOGJUcG85cW4ycmo?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
+    },
+    {
+      "title": "Sutida Mongkolsuthree - Prestige Online Singapore",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0FaaThuTHI5N1JTS3UzMXgzRlVWN1BPajRGckxOUHkyYV9DOElDTDRqQ3dCamJCdWRpMTdxX0JfT3FxdExIVF9RQ3o5MmY2cEU0NTVKY0lsS01yODZreWZyMXBzQXF1WFhGVTRrXzU4UFVhSG1Sc2ZBTXByck9Jb1FJRzhFTkZ2cnBoSFNzSWJOZ9IBlwFBVV95cUxORkdCd0pvdkI0R2NUaERIazNEUENvNDJhM2hfUG",
+      "date": "Mon, 20 Feb 2023 20:47:27 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0FaaThuTHI5N1JTS3UzMXgzRlVWN1BPajRGckxOUHkyYV9DOElDTDRqQ3dCamJCdWRpMTdxX0JfT3FxdExIVF9RQ3o5MmY2cEU0NTVKY0lsS01yODZreWZyMXBzQXF1WFhGVTRrXzU4UFVhSG1Sc2ZBTXByck9Jb1FJRzhFTkZ2cnBoSFNzSWJOZ9IBlwFBVV95cUxORkdCd0pvdkI0R2NUaERIazNEUENvNDJhM2hfUGcxWURiaTc4dDhmWFlRMnFSbHEwUUhuamJUcHVNWE1meksxYmZ3Z3kzUW1sVHFiRjdaX2I2NUxMNmV0OVMxODFBUU9abW1HS3dPbWxLTllRNU04bE9VYnBjRGdnQ1pFQUpMU2ozdlBZZWJqOGkwOVFkSXln?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 11/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] SEC reviews busy year in cybercrime enforcement\n- [Bangkok Post Business] Thai insurers prepare B10bn for debt purchases",
+  "claude_prompt": "CFO FX Brief 11/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] BoT eyes greater regulatory powers",
   "stats": {
-    "fx_news_count": 2,
-    "synnex_news_count": 1,
+    "fx_news_count": 1,
+    "synnex_news_count": 20,
     "data_sources": [
-      "SET Official",
-      "Bangkok Post Business"
+      "Bangkok Post Business",
+      "Google News EN",
+      "Google News TH"
     ]
   }
 }
