@@ -1,13 +1,20 @@
 {
-  "last_updated": "2026-12-11 21:13:03 BKK",
+  "last_updated": "2026-12-12 02:05:59 BKK",
   "rate": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "buying": 0,
     "selling": 0,
     "mid": 0,
     "source": "Unavailable - Please check BOT website"
   },
   "news": [
+    {
+      "title": "Stocks and oil slump on growing AI fears",
+      "description": "LONDON - Stock markets slumped across Europe and Asia on Friday following a huge slide on Wall Street as investors retreated over AI fears and hikes to US interest rates that could slow growth in the",
+      "date": "Fri, 11 Dec 2026 21:45:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
+      "source": "Bangkok Post Business"
+    },
     {
       "title": "Myanmar tourism at rock bottom as foreign visitors shun Bagan",
       "description": "Once bustling with foreign tourists, the ancient city of Bagan in central Myanmar has fallen eerily quiet as civil war compounds the damage wrought by the coronavirus pandemic on the country's tourism",
@@ -65,16 +72,6 @@
       "priority": 5
     },
     {
-      "title": "ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน? - Brand Inside",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5\" target=\"_blank\">ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน?</a>",
-      "date": "Mon, 16 Aug 2021 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
       "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1 - RYT9",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">R",
       "date": "Fri, 08 Aug 2025 03:25:42 GMT",
@@ -85,20 +82,20 @@
       "priority": 5
     },
     {
-      "title": "SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ.ย.นี้ ห้ามพลาด ส่องไฮไลท์สินค้าสุดว้าวกับส่วนลดมากกว่า 90% - Thaimobilecenter",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ",
-      "date": "Wed, 16 Nov 2022 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5",
+      "title": "ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024” - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
+      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
       "priority": 5
     },
     {
-      "title": "ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024” - posttoday",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
-      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
+      "title": "SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ.ย.นี้ ห้ามพลาด ส่องไฮไลท์สินค้าสุดว้าวกับส่วนลดมากกว่า 90% - Thaimobilecenter",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ",
+      "date": "Wed, 16 Nov 2022 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -225,13 +222,13 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 11/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Myanmar tourism at rock bottom as foreign visitors shun Bagan\n- [Bangkok Post Business] BoT eyes greater regulatory powers",
+  "claude_prompt": "CFO FX Brief 12/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Stocks and oil slump on growing AI fears\n- [Bangkok Post Business] Myanmar tourism at rock bottom as foreign visitors shun Bagan\n- [Bangkok Post Business] BoT eyes greater regulatory powers",
   "stats": {
-    "fx_news_count": 2,
-    "synnex_news_count": 20,
+    "fx_news_count": 3,
+    "synnex_news_count": 19,
     "data_sources": [
-      "Bangkok Post Business",
       "Google News EN",
+      "Bangkok Post Business",
       "Google News TH"
     ]
   }
