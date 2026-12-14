@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-12 10:59:27 BKK",
+  "last_updated": "2026-12-14 20:08:11 BKK",
   "rate": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "buying": 0,
     "selling": 0,
     "mid": 0,
@@ -9,38 +9,24 @@
   },
   "news": [
     {
-      "title": "Baht likely faces volatile 2027",
-      "description": "As the year draws to a close, businesses and investors are looking for clues about the baht's direction in 2027, with the widening interest rate differential between Thailand and the US expected to pu",
-      "date": "Sat, 12 Dec 2026 06:47:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3371110/baht-likely-faces-volatile-2027",
+      "title": "Pattaya hails B6bn Tomorrowland boost, seeks motorbike taxi checks",
+      "description": "CHON BURI &mdash; Tomorrowland Thailand 2026 generated at least 6 billion baht in economic activity, says Pattaya Mayor Poramet Ngampichet, who is calling for motorcycle taxi drivers to be registered",
+      "date": "Mon, 14 Dec 2026 15:27:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3372236/pattaya-hails-b6bn-tomorrowland-boost-seeks-motorbike-taxi-checks",
       "source": "Bangkok Post Business"
     },
     {
-      "title": "DB adds B3.62bn for Thai branch",
-      "description": "Deutsche Bank has injected 3.62 billion baht worth of fresh capital into its Bangkok branch to support business expansion, in line with positive growth prospects for private investment in Thailand and",
-      "date": "Sat, 12 Dec 2026 05:07:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3371070/db-adds-b362bn-for-thai-branch",
+      "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement",
+      "description": "HANOI - Vietnam's government announced on Monday multibillion-dollar deals involving Boeing planes and the approval of a $900 million Trump Tower in Hanoi, as the Southeast Asian nation completed talk",
+      "date": "Mon, 14 Dec 2026 15:25:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3372250/vietnam-announces-boeing-deals-approval-of-trump-tower-ahead-of-us-trade-agreement",
       "source": "Bangkok Post Business"
     },
     {
-      "title": "SET slowly recovering from rocky November",
-      "description": "November usually is a better month for stock markets than October, but this year was an exception. The Stock Exchange of Thailand (SET) was affected early in the month by a decline of $10 per barrel i",
-      "date": "Sat, 12 Dec 2026 01:00:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3370895/set-slowly-recovering-from-rocky-november",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Shares retreat as AI financing worries rise",
-      "description": "RECAP: Global stocks tumbled yesterday as renewed financing concerns shook the AI sector, triggering a rout in &zwnj;technology shares and driving investors to the safety of bonds and the US dollar.",
-      "date": "Sat, 12 Dec 2026 01:00:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3370975/shares-retreat-as-ai-financing-worries-rise",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Stocks and oil slump on growing AI fears",
-      "description": "LONDON - Stock markets slumped across Europe and Asia on Friday following a huge slide on Wall Street as investors retreated over AI fears and hikes to US interest rates that could slow growth in the",
-      "date": "Fri, 11 Dec 2026 21:45:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
+      "title": "Hawkish US rate outlook keeps gold prices in check",
+      "description": "Gold prices rallied on bargain-hunting last Friday but still ended the week with a small loss as Federal Reserve policy makers signalled at least two more interest rate increases to tame persistent US",
+      "date": "Mon, 14 Dec 2026 06:12:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3371995/hawkish-us-rate-outlook-keeps-gold-prices-in-check",
       "source": "Bangkok Post Business"
     }
   ],
@@ -60,16 +46,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMixgZBVV95cUxQeHlDTjhGNkNZZTJiZlRDSjAxd0hMMUF1NTJDd19sYlBXX0RuajU5QWdnWi1PTkRMaVBpNGV5djFEQzZLTzEwZ2VYeDhuTnZiUXUyY0MzX1FmVTlVOUtIcXpobjFkRFM1SVZVckdTNEtseFVXTkdnZ09VdjB6NGkyS2k4blMyejRhQVM1UEIzZ3ZCVzJPVnpqRkdMMlo5RmpfQ2I4Tm9IQzlrRFQ5aTFfOVlmVWdheDdtSz",
       "date": "Wed, 11 Nov 2026 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMixgZBVV95cUxQeHlDTjhGNkNZZTJiZlRDSjAxd0hMMUF1NTJDd19sYlBXX0RuajU5QWdnWi1PTkRMaVBpNGV5djFEQzZLTzEwZ2VYeDhuTnZiUXUyY0MzX1FmVTlVOUtIcXpobjFkRFM1SVZVckdTNEtseFVXTkdnZ09VdjB6NGkyS2k4blMyejRhQVM1UEIzZ3ZCVzJPVnpqRkdMMlo5RmpfQ2I4Tm9IQzlrRFQ5aTFfOVlmVWdheDdtSzRoLUFCbEhUWHdpZmE2YmpQSEtTSUpZYWo3TXlfTGNvYzRkV1JtWkNuRU1Qek5qRksxaUNjdjhROERsTWJhVkJwSjEtQmljbFd6dzVWLW9LcXJTWTRoTmlkYmlBUGpXTEdPUnB0bHc4S3pwVEpLNW8tdzl1WDVoa0pXRURWVDY3MHBmRkNfcmNtbm91NWQwdTZjVEp1QlVaV3J2VkM1UUZiWHV3X01Nc3EzOE1iUmFDbmhNRXhKOVZVb09ZOWo4dVRwMVpZa2xCYXU0dFdNaG40WHR5ZXdPY1Vqc3FvZmZ2ajJ0REVSNDRJLVpVOTlRNTFUbW1OZ29QWXgwaWtmWnF5Q1FtWXhKenNhWnV3b2pmczV3eGxZd0Q2YU9VRXctTGxqM3ZrQVdPZVU4R0RER01tUXYtMDhOOGdZT1ZTS3JKVWRwWEtGUjZONUZ3cVpxZzhGaHFxcVFkeFF6M0xRYTFxazg3V1BFbFcwM2xzNmgyVklDcGowUnlycF9rbkRmNkRzcUNkbF9rQUI3UGFLdVBxYnpjR05aNnBCTjdVUUJLWGlHQnpMVVRGLUxsZndVWVdKSm1jb0J3d0dhTnc1NlFoQVNtNk41Tk8tYXFJLUhVT1BrS3FKNkQ0VC15ZmIwc0hOUXh0Zk5mREtmSko5LVRWVjYySWt0RFNKX29ZZkZWUjVmZGl3U0VNSVRPVTF0OWpObV9UVW10WmdOWDlTLVJvSDQ0RTY1bDJOLTNlZmNMckMwVkFkSzJwNE5NQ0I4Y3pMNXNTSWNXbzlfN19DbTZJMUsyWW54NFpPOERzYmRoMVQ3b0ViYWV1T0JDeXlURE5fUFEzOS1pUWgzRlp4U0UzS2w3UGd6TDFCR3Vn?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
-      "title": "Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้าหมาย 26 บาท - efinanceThai",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5\" target=\"_blank\">Nintendo Switch 2 จะดันหุ้น SYNEX ไปได้ไกลแค่ไหน? วิเคราะห์ราคาเป้า",
-      "date": "Tue, 17 Jun 2025 18:44:10 GMT",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZ1F4MWFIeHZpS01pNkl3WVVObmpWZXg2T2lUdHM2b044YWRwalBrQnFRLTcyUlZQVU1UUVpEQlRsSnp0c0NzUktJcTQyYWpET09OUmdYalBldmVONm1ZMDl4LXJSV3NUWlVZV1lOM2s1RzNybmpJ?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -96,16 +72,6 @@
       "priority": 5
     },
     {
-      "title": "ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024” - posttoday",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
-      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
       "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1 - RYT9",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zOHQyMERfTXpWNXp5aVBwaDdBU3hVb0pUVkxaX2NHR3o2OHBwdTZITTNMQm1YQkxpUHg1dDZnRHNCTkx6TUJqdnpTdw?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ \"gamescom asia x Thailand Game Show\" โชว์ศักยภาพ No.1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">R",
       "date": "Fri, 08 Aug 2025 03:25:42 GMT",
@@ -120,6 +86,16 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ",
       "date": "Wed, 16 Nov 2022 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024” - posttoday",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
+      "date": "Tue, 24 Sep 2024 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -207,9 +183,9 @@
     },
     {
       "title": "HUAWEI eKit Joins Hands with Distribution Partners to Explore Unlimited Opportunities in Thailand SME market - Huawei Enterprise",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUExVWWNHMzNQeVNJMjMwWkVoMHkwdWtsTjVPOEpNaVptRTZMY3VnVVNYeWdjdnFJRGNrUk9BNTNOOWczOUhRcTVSM21DRU9uMW9nT1A5LU55aWVHRG5ScnI4aXBBY2xCaXAzZDc4ZnVIb0tUT1NwVjYyTWt3aTN5RnByUQ?oc=5\" target=\"_blank\">HUAWEI eKit Joins Hands with Distribution Partner",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1hld0ctUWpaNHdaY0tQZERNa0Q3RlZMbWdack4wLWZjN0s4eGc5dDBDd0t1bEx6MkRXa2d2X2hoNGQ3Y3dCQjBlSGQwSHhGb1Zqa2JYRGhUeVFJTHNrWXU0R1JDYU1NSVp2bkVMci1PTEpVVUZuaEJJZk9fOGpQVmZaVQ?oc=5\" target=\"_blank\">HUAWEI eKit Joins Hands with Distribution Partner",
       "date": "Wed, 08 Nov 2023 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUExVWWNHMzNQeVNJMjMwWkVoMHkwdWtsTjVPOEpNaVptRTZMY3VnVVNYeWdjdnFJRGNrUk9BNTNOOWczOUhRcTVSM21DRU9uMW9nT1A5LU55aWVHRG5ScnI4aXBBY2xCaXAzZDc4ZnVIb0tUT1NwVjYyTWt3aTN5RnByUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1hld0ctUWpaNHdaY0tQZERNa0Q3RlZMbWdack4wLWZjN0s4eGc5dDBDd0t1bEx6MkRXa2d2X2hoNGQ3Y3dCQjBlSGQwSHhGb1Zqa2JYRGhUeVFJTHNrWXU0R1JDYU1NSVp2bkVMci1PTEpVVUZuaEJJZk9fOGpQVmZaVQ?oc=5",
       "source": "Google News EN",
       "category": "general",
       "trusted": false,
@@ -234,22 +210,12 @@
       "category": "general",
       "trusted": false,
       "priority": 6
-    },
-    {
-      "title": "SYNNEX and COPPERWIRED launches SE Asia’s first Nintendo store at Siam Paragon - Thaiger",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlZxWGFoMjBUYUxZQ1RyZ1QxOXltZGExYlhrcjYyemlhTExOMmo5RHBJVG93Mi1HWmZjNTh0RjFzTElXN0x3ZVVSRFNObkVGX0haUWQyVUVHX3lXWWRQdTRCTlFfX1Y5Vmt5Y0lKT1NrZTNtSHBDUTJCU2Z2NG9VMkJDMWF0S2JJRnpZb2tlVTdZV0RUU290dDEwMDM3NTVwM3RXV3BvczJmV3NjS0tjckhzdFBmWUk?oc",
-      "date": "Mon, 25 Nov 2024 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlZxWGFoMjBUYUxZQ1RyZ1QxOXltZGExYlhrcjYyemlhTExOMmo5RHBJVG93Mi1HWmZjNTh0RjFzTElXN0x3ZVVSRFNObkVGX0haUWQyVUVHX3lXWWRQdTRCTlFfX1Y5Vmt5Y0lKT1NrZTNtSHBDUTJCU2Z2NG9VMkJDMWF0S2JJRnpZb2tlVTdZV0RUU290dDEwMDM3NTVwM3RXV3BvczJmV3NjS0tjckhzdFBmWUk?oc=5",
-      "source": "Google News EN",
-      "category": "general",
-      "trusted": false,
-      "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 12/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Baht likely faces volatile 2027\n- [Bangkok Post Business] DB adds B3.62bn for Thai branch\n- [Bangkok Post Business] SET slowly recovering from rocky November\n- [Bangkok Post Business] Shares retreat as AI financing worries rise\n- [Bangkok Post Business] Stocks and oil slump on growing AI fears",
+  "claude_prompt": "CFO FX Brief 14/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Pattaya hails B6bn Tomorrowland boost, seeks motorbike taxi checks\n- [Bangkok Post Business] Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement\n- [Bangkok Post Business] Hawkish US rate outlook keeps gold prices in check",
   "stats": {
-    "fx_news_count": 5,
-    "synnex_news_count": 20,
+    "fx_news_count": 3,
+    "synnex_news_count": 18,
     "data_sources": [
       "Google News TH",
       "Google News EN",
