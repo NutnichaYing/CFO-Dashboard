@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 05:44:13 BKK",
+  "last_updated": "2026-12-16 06:56:06 BKK",
   "rate": {
     "date": "2026-12-16",
     "buying": 0,
@@ -27,13 +27,6 @@
       "description": "Thailand expects spending to reach ​3.91 trillion baht in the 2028 fiscal year, with a budget deficit projected at 653 billion baht, the Ministry of Finance said on Tuesday.",
       "date": "Tue, 15 Dec 2026 21:28:00 +0700",
       "link": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Cabinet approves increase in rooftop solar subsidies",
-      "description": "Thailand's cabinet ​has ​approved an &zwnj;increase in rooftop solar subsidies to 75,000 ​baht ⁠per household, up from &zwnj;50,000 baht, Deputy Interior Minister Polapee Suwunchwee ⁠said on Tuesday.",
-      "date": "Tue, 15 Dec 2026 14:16:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3372901/thailands-cabinet-approves-increase-in-rooftop-solar-subsidies",
       "source": "Bangkok Post Business"
     }
   ],
@@ -219,14 +212,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 16/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Thai-US interest rate gap set to widen\n- [Bangkok Post Business] SET calls for reforms to broaden market\n- [Bangkok Post Business] Thailand expects smaller budget deficit in 2028\n- [Bangkok Post Business] Cabinet approves increase in rooftop solar subsidies",
+  "claude_prompt": "CFO FX Brief 16/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Thai-US interest rate gap set to widen\n- [Bangkok Post Business] SET calls for reforms to broaden market\n- [Bangkok Post Business] Thailand expects smaller budget deficit in 2028",
   "stats": {
-    "fx_news_count": 4,
+    "fx_news_count": 3,
     "synnex_news_count": 18,
     "data_sources": [
       "Google News EN",
-      "Google News TH",
-      "Bangkok Post Business"
+      "Bangkok Post Business",
+      "Google News TH"
     ]
   }
 }
