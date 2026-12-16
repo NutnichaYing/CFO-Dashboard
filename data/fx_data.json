@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 20:59:48 BKK",
+  "last_updated": "2026-12-16 21:58:10 BKK",
   "rate": {
     "date": "2026-12-16",
     "buying": 0,
@@ -11,7 +11,7 @@
     {
       "title": "ไม่สามารถดึงข่าวอัตโนมัติได้",
       "description": "กรุณาตรวจสอบข่าว FX จาก Reuters หรือ Bangkok Post",
-      "date": "2026-12-16 20:59",
+      "date": "2026-12-16 21:58",
       "link": "https://www.reuters.com/markets/currencies/",
       "source": "Manual"
     }
@@ -52,6 +52,16 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5\" target=\"_blank\">ส่องผลประกอบการครึ่งปีแรกของ ค้าส่งสินค้าไอที กระแส Work form Home ดันยอดขายขนาดไหน?</a>",
       "date": "Mon, 16 Aug 2021 07:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ka2Y5blk3U1Y4RXg3ekRSMzB2WXFraGdZZWxQLVlZUVJCdHZPRmhkTXlMUU9GSWg4SmR2d0JSUnNqNF93RmZIYzVoaEpIaTFlQTNZcU1HMUNFNHY4amJkYnJqUUgyLXM?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "“SYNNEX จับมือ AWS พัฒนาโซลูชัน เพื่อเร่งการเปลี่ยนแปลงทางดิจิทัล พร้อมขยายธุรกิจสู่ระดับภูมิภาค - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zMll3MFMxUXZXMURScER2Tm5tdU9WMVkzWEVlVWhUeEVwT1FQZmdXek5BMUxBSzRRWkU3SG5sUzRJX0kteDkyOWJHVS1xLTZ0bXRxX19R?oc=5\" target=\"_blank\">“SYNNEX จับมือ AWS พัฒนาโซลูชัน เพื่อเร่งการเปลี่ยนแปลงทางดิจิทัล พร้อมขยายธุรกิจสู่ระดับภูมิภาค - มิติหุ้น | ช",
+      "date": "Mon, 24 Mar 2025 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zMll3MFMxUXZXMURScER2Tm5tdU9WMVkzWEVlVWhUeEVwT1FQZmdXek5BMUxBSzRRWkU3SG5sUzRJX0kteDkyOWJHVS1xLTZ0bXRxX19R?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -112,16 +122,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5\" target=\"_blank\">สุธิดา มงคลสุธี ทายาทกิจการหมื่นล้าน รับไม้ยืนหนึ่ง IT ecosystem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</fo",
       "date": "Mon, 17 Apr 2023 07:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OU2JGRnRBbXZYZFBSdWl4WklHVEFwRnVIMU1MdGtXZmg0cldCby1NQUpsRmpjUW1KTTVWSnRwM29hd3M1UktjYVRyVDZVTTFMX01n?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
-      "title": "SYNNEX Clearance Fair 2022 งานลดราคาสินค้าไอทีสูงสุด 90% กว่าพันรายการ 18-19 พฤศจิกายน 2565 นี้!! - Thaimobilecenter",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmx6N255RUdXdzVJcWItNkQyZi1pZk03OENjbVdJSllsQ0hPa1Q5ZjU1dGcxVWd3SlhZWUp6c1Y3RWlWeDVrLTFfMHVWZnAxemRjMFFJNVhtRFdCNGRlaUpJbzkwb1BhRlE5TkZBTU1KT0ZJU0tVSS04S3lZZnFETDJjV2RLUQ?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 งานลดราคาสินค้าไอท",
-      "date": "Thu, 03 Nov 2022 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmx6N255RUdXdzVJcWItNkQyZi1pZk03OENjbVdJSllsQ0hPa1Q5ZjU1dGcxVWd3SlhZWUp6c1Y3RWlWeDVrLTFfMHVWZnAxemRjMFFJNVhtRFdCNGRlaUpJbzkwb1BhRlE5TkZBTU1KT0ZJU0tVSS04S3lZZnFETDJjV2RLUQ?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -203,8 +203,8 @@
     "fx_news_count": 1,
     "synnex_news_count": 18,
     "data_sources": [
-      "Google News TH",
       "Google News EN",
+      "Google News TH",
       "Manual"
     ]
   }
