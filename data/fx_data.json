@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 03:11:00 BKK",
+  "last_updated": "2026-12-17 12:07:20 BKK",
   "rate": {
     "date": "2026-12-17",
     "buying": 0,
@@ -9,11 +9,18 @@
   },
   "news": [
     {
-      "title": "ไม่สามารถดึงข่าวอัตโนมัติได้",
-      "description": "กรุณาตรวจสอบข่าว FX จาก Reuters หรือ Bangkok Post",
-      "date": "2026-12-17 03:10",
-      "link": "https://www.reuters.com/markets/currencies/",
-      "source": "Manual"
+      "title": "Thai industrial sentiment rises in November",
+      "description": "Thailand's industrial sentiment index &zwnj;rose to 91.4 in November from 89.9 ⁠the previous month, &zwnj;the Federation of Thai Industries said ⁠on Thursday.",
+      "date": "Thu, 17 Dec 2026 10:02:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3374030/thai-industrial-sentiment-rises-in-november",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Italy's Comau selects Thailand as key hub",
+      "description": "Comau, an Italian industrial automation and advanced robotics manufacturer based in Turin, has selected Thailand as a key regional hub for automation, engineering and intralogistics.",
+      "date": "Thu, 17 Dec 2026 06:15:00 +0700",
+      "link": "https://www.bangkokpost.com/business/motoring/3373866/italys-comau-selects-thailand-as-key-hub",
+      "source": "Bangkok Post Business"
     }
   ],
   "synnex_news": [
@@ -198,14 +205,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 17/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Manual] ไม่สามารถดึงข่าวอัตโนมัติได้",
+  "claude_prompt": "CFO FX Brief 17/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Thai industrial sentiment rises in November\n- [Bangkok Post Business] Italy's Comau selects Thailand as key hub",
   "stats": {
-    "fx_news_count": 1,
+    "fx_news_count": 2,
     "synnex_news_count": 18,
     "data_sources": [
-      "Manual",
-      "Google News TH",
-      "Google News EN"
+      "Google News EN",
+      "Bangkok Post Business",
+      "Google News TH"
     ]
   }
 }
