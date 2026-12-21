@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18 23:38:42 BKK",
+  "last_updated": "2026-12-21 11:42:14 BKK",
   "rate": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "buying": 0,
     "selling": 0,
     "mid": 0,
@@ -9,18 +9,11 @@
   },
   "news": [
     {
-      "title": "Title, part of AssetWise Group, unveils DARAYANA flagship in Phuket",
-      "description": "Rhom Bho Property, better known as The TITLE, a subsidiary of AssetWise Plc (ASW), is strengthening its presence in Phuket&rsquo;s luxury residential market with DARAYANA, an 8-billion-baht flagship d",
-      "date": "Fri, 18 Dec 2026 13:12:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3372930/title-part-of-assetwise-group-unveils-darayana-flagship-in-phuket",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "KGI highlights transport sector growth drivers",
-      "description": "Interest rates and exchange-rate stability, alongside international tourism and domestic economic growth, will be key factors shaping Thailand's transport sector in 2027, says KGI Securities, as the b",
-      "date": "Fri, 18 Dec 2026 07:16:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3374530/kgi-highlights-transport-sector-growth-drivers",
-      "source": "Bangkok Post Business"
+      "title": "ไม่สามารถดึงข่าวอัตโนมัติได้",
+      "description": "กรุณาตรวจสอบข่าว FX จาก Reuters หรือ Bangkok Post",
+      "date": "2026-12-21 11:42",
+      "link": "https://www.reuters.com/markets/currencies/",
+      "source": "Manual"
     }
   ],
   "synnex_news": [
@@ -55,10 +48,10 @@
       "priority": 5
     },
     {
-      "title": "“SYNNEX จับมือ AWS พัฒนาโซลูชัน เพื่อเร่งการเปลี่ยนแปลงทางดิจิทัล พร้อมขยายธุรกิจสู่ระดับภูมิภาค - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zMll3MFMxUXZXMURScER2Tm5tdU9WMVkzWEVlVWhUeEVwT1FQZmdXek5BMUxBSzRRWkU3SG5sUzRJX0kteDkyOWJHVS1xLTZ0bXRxX19R?oc=5\" target=\"_blank\">“SYNNEX จับมือ AWS พัฒนาโซลูชัน เพื่อเร่งการเปลี่ยนแปลงทางดิจิทัล พร้อมขยายธุรกิจสู่ระดับภูมิภาค - มิติหุ้น | ช",
-      "date": "Mon, 24 Mar 2025 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zMll3MFMxUXZXMURScER2Tm5tdU9WMVkzWEVlVWhUeEVwT1FQZmdXek5BMUxBSzRRWkU3SG5sUzRJX0kteDkyOWJHVS1xLTZ0bXRxX19R?oc=5",
+      "title": "SYNEX เปิด `Nintendo Authorized Store by SYNNEX` แห่งแรกในอาเซียน หวังยอดขายปีหน้า 1,000 ลบ. - efin.finance",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucXJmM1Nic0JnejZFT0czUlRUSXpnaEhDUDBRWnRRWDFwd3VoUktDZDBSa0Fmb1RTdng0V1FuV0xocmtaLXJkVTJVVWYwbjRMYmRnMTI1WnlucHJyb0k2NE1B?oc=5\" target=\"_blank\">SYNEX เปิด `Nintendo Authorized Store by SYNNEX` แห่งแรกในอาเซียน หวังยอดขายปีหน้า 1,000 ลบ.</a",
+      "date": "Thu, 21 Nov 2024 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucXJmM1Nic0JnejZFT0czUlRUSXpnaEhDUDBRWnRRWDFwd3VoUktDZDBSa0Fmb1RTdng0V1FuV0xocmtaLXJkVTJVVWYwbjRMYmRnMTI1WnlucHJyb0k2NE1B?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -115,20 +108,20 @@
       "priority": 5
     },
     {
-      "title": "SYNNEX Clearance Fair 2022 งานลดราคาสินค้าไอทีสูงสุด 90% กว่าพันรายการ 18-19 พฤศจิกายน 2565 นี้!! - Thaimobilecenter",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmx6N255RUdXdzVJcWItNkQyZi1pZk03OENjbVdJSllsQ0hPa1Q5ZjU1dGcxVWd3SlhZWUp6c1Y3RWlWeDVrLTFfMHVWZnAxemRjMFFJNVhtRFdCNGRlaUpJbzkwb1BhRlE5TkZBTU1KT0ZJU0tVSS04S3lZZnFETDJjV2RLUQ?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 งานลดราคาสินค้าไอท",
-      "date": "Thu, 03 Nov 2022 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmx6N255RUdXdzVJcWItNkQyZi1pZk03OENjbVdJSllsQ0hPa1Q5ZjU1dGcxVWd3SlhZWUp6c1Y3RWlWeDVrLTFfMHVWZnAxemRjMFFJNVhtRFdCNGRlaUpJbzkwb1BhRlE5TkZBTU1KT0ZJU0tVSS04S3lZZnFETDJjV2RLUQ?oc=5",
+      "title": "SYNNEX ร่วมยกระดับงานเกมนานาชาติ gamescom asia x Thailand Game Show โชว์ศักยภาพ No.1 Gaming Distributor หนุนวงการเกมไทยสู่เวทีโลก - Online Station",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YVHV6c1B5RXdnNURVU3RETGdZUE5DOFR4R0ZTd1htS2VwMkIwYndSdm1ZODJzeXo3NmNyMjVlblJyb21jV2JIaVJPeWNLV3M1RnhuR0c4OHVPRGRsRXRDSG5PQQ?oc=5\" target=\"_blank\">SYNNEX ร่วมยกระดับงานเกมนานาชาติ gamescom asia x Thailand Game Show โชว์ศักยภาพ No.1 Gaming D",
+      "date": "Sun, 10 Aug 2025 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YVHV6c1B5RXdnNURVU3RETGdZUE5DOFR4R0ZTd1htS2VwMkIwYndSdm1ZODJzeXo3NmNyMjVlblJyb21jV2JIaVJPeWNLV3M1RnhuR0c4OHVPRGRsRXRDSG5PQQ?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
       "priority": 5
     },
     {
-      "title": "ซินเน็คขนทัพสินค้า “Trusted By Synnex” จากแบรนด์ไอทีชั้นนำ บุกงาน TME 2024 ย้ำความแข็งแกร่งนัมเบอร์วันไอทีดิสทริบิวเตอร์ - Thaimobilecenter",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5\" target=\"_blank\">ซินเน็คขนทัพสินค้า “Trusted By Synnex” จากแบรนด์ไอทีชั้นนำ บุกงาน TME 2024 ย้",
-      "date": "Sat, 10 Feb 2024 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jRjdLZWsxdUVhdWtYZDFuM0xFRFFlV1FXM3pTalBLOWpsSDc4V09EWEZwT0NUZV9QYm1vMVA0aUtoXy1WQXlRRUNpU0dpTlNTbEVGN1BQUFVfZ1c5LU9QVDBodk56dUdpTVNXVkl0Yw?oc=5",
+      "title": "SYNNEX Clearance Fair 2022 งานลดราคาสินค้าไอทีสูงสุด 90% กว่าพันรายการ 18-19 พฤศจิกายน 2565 นี้!! - Thaimobilecenter",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmx6N255RUdXdzVJcWItNkQyZi1pZk03OENjbVdJSllsQ0hPa1Q5ZjU1dGcxVWd3SlhZWUp6c1Y3RWlWeDVrLTFfMHVWZnAxemRjMFFJNVhtRFdCNGRlaUpJbzkwb1BhRlE5TkZBTU1KT0ZJU0tVSS04S3lZZnFETDJjV2RLUQ?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 งานลดราคาสินค้าไอท",
+      "date": "Thu, 03 Nov 2022 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmx6N255RUdXdzVJcWItNkQyZi1pZk03OENjbVdJSllsQ0hPa1Q5ZjU1dGcxVWd3SlhZWUp6c1Y3RWlWeDVrLTFfMHVWZnAxemRjMFFJNVhtRFdCNGRlaUpJbzkwb1BhRlE5TkZBTU1KT0ZJU0tVSS04S3lZZnFETDJjV2RLUQ?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -155,16 +148,6 @@
       "priority": 6
     },
     {
-      "title": "Kittipong Prasobchokchaikul Joins Synnex Thailand as Head of Human Resources Operations - hrtoday.in",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTFhM3lnSXFNajBLb3ZENU1kcXpoVHhWWW54UDNKR3BpTU9EVnMxYlJ4bVRUOWNzY1E2amcwbWdFZkR3Wk1ucHM0ZWZIWHlnVkN3RzBXMTdSSzlLYl9NbXhFRXBHcXRmWTlRTTVpUmkySUUyRzdITEd3RzJ0cFlnX3BJTXd2RFJVZE5Gb2k4ZXBVVGZKZnh1S01KemNhSmxoY3cwUWhIZ2pGQ2c?oc=5\" target=\"_bla",
-      "date": "Thu, 02 May 2024 18:54:14 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTFhM3lnSXFNajBLb3ZENU1kcXpoVHhWWW54UDNKR3BpTU9EVnMxYlJ4bVRUOWNzY1E2amcwbWdFZkR3Wk1ucHM0ZWZIWHlnVkN3RzBXMTdSSzlLYl9NbXhFRXBHcXRmWTlRTTVpUmkySUUyRzdITEd3RzJ0cFlnX3BJTXd2RFJVZE5Gb2k4ZXBVVGZKZnh1S01KemNhSmxoY3cwUWhIZ2pGQ2c?oc=5",
-      "source": "Google News EN",
-      "category": "general",
-      "trusted": false,
-      "priority": 6
-    },
-    {
       "title": "HUAWEI eKit Joins Hands with Distribution Partners to Explore Unlimited Opportunities in Thailand SME market - Huawei Enterprise",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUExVWWNHMzNQeVNJMjMwWkVoMHkwdWtsTjVPOEpNaVptRTZMY3VnVVNYeWdjdnFJRGNrUk9BNTNOOWczOUhRcTVSM21DRU9uMW9nT1A5LU55aWVHRG5ScnI4aXBBY2xCaXAzZDc4ZnVIb0tUT1NwVjYyTWt3aTN5RnByUQ?oc=5\" target=\"_blank\">HUAWEI eKit Joins Hands with Distribution Partner",
       "date": "Wed, 08 Nov 2023 08:00:00 GMT",
@@ -185,6 +168,16 @@
       "priority": 6
     },
     {
+      "title": "SYNNEX and COPPERWIRED launches SE Asia’s first Nintendo store at Siam Paragon - Thaiger",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlZxWGFoMjBUYUxZQ1RyZ1QxOXltZGExYlhrcjYyemlhTExOMmo5RHBJVG93Mi1HWmZjNTh0RjFzTElXN0x3ZVVSRFNObkVGX0haUWQyVUVHX3lXWWRQdTRCTlFfX1Y5Vmt5Y0lKT1NrZTNtSHBDUTJCU2Z2NG9VMkJDMWF0S2JJRnpZb2tlVTdZV0RUU290dDEwMDM3NTVwM3RXV3BvczJmV3NjS0tjckhzdFBmWUk?oc",
+      "date": "Mon, 25 Nov 2024 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlZxWGFoMjBUYUxZQ1RyZ1QxOXltZGExYlhrcjYyemlhTExOMmo5RHBJVG93Mi1HWmZjNTh0RjFzTElXN0x3ZVVSRFNObkVGX0haUWQyVUVHX3lXWWRQdTRCTlFfX1Y5Vmt5Y0lKT1NrZTNtSHBDUTJCU2Z2NG9VMkJDMWF0S2JJRnpZb2tlVTdZV0RUU290dDEwMDM3NTVwM3RXV3BvczJmV3NjS0tjckhzdFBmWUk?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
+    },
+    {
       "title": "Synnex Thailand Raises the Bar for IT Distributors with Huawei as its Trusted Partner for Digital Transformation - Huawei Enterprise",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3ROM21VSHhkZ2R0U0ZYTWlFS0hES2kwNERCRjZWaUlRZ2h3XzdiV2dKRkg0OXVfRXJPN1R1Y0dheWwxR0lLNlF5OTZRbGJLX3lXd3NRdlRISUlDZ0FrOVEzUV82XzlrQ2hKOHhZQTJrZWpSTnNxX3I2enYtcFozaGFLT3J4OEhkM3k3YWFkRHZ1Nzh1d1RwdTM0RVJDamtnbEtrZA?oc=5\" target=\"_blank\">Synne",
       "date": "Fri, 24 Dec 2021 16:50:21 GMT",
@@ -195,14 +188,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 18/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Title, part of AssetWise Group, unveils DARAYANA flagship in Phuket\n- [Bangkok Post Business] KGI highlights transport sector growth drivers",
+  "claude_prompt": "CFO FX Brief 21/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Manual] ไม่สามารถดึงข่าวอัตโนมัติได้",
   "stats": {
-    "fx_news_count": 2,
+    "fx_news_count": 1,
     "synnex_news_count": 17,
     "data_sources": [
+      "Manual",
       "Google News TH",
-      "Google News EN",
-      "Bangkok Post Business"
+      "Google News EN"
     ]
   }
 }
