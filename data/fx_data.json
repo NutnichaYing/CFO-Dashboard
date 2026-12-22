@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 03:06:23 BKK",
+  "last_updated": "2026-12-22 12:58:04 BKK",
   "rate": {
     "date": "2026-12-22",
     "buying": 0,
@@ -9,11 +9,25 @@
   },
   "news": [
     {
-      "title": "ไม่สามารถดึงข่าวอัตโนมัติได้",
-      "description": "กรุณาตรวจสอบข่าว FX จาก Reuters หรือ Bangkok Post",
-      "date": "2026-12-22 03:06",
-      "link": "https://www.reuters.com/markets/currencies/",
-      "source": "Manual"
+      "title": "Thai bourse preps new investment landscape",
+      "description": "The Stock Exchange of Thailand (SET) is preparing to reshape the country's capital market to attract a broader range of businesses and investment opportunities as it seeks to position the bourse for a",
+      "date": "Tue, 22 Dec 2026 05:04:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3376704/thai-bourse-preps-new-investment-landscape",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Berli Jucker to spend B12bn on expansion",
+      "description": "SET-listed Berli Jucker (BJC) plans to spend more than 12 billion baht next year, split equally between its Big C retail arm and manufacturing operations to accelerate regional expansion, anchored by",
+      "date": "Tue, 22 Dec 2026 04:56:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3376679/berli-jucker-to-spend-b12bn-on-expansion",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Court dismisses case against Nestlé",
+      "description": "The Central Intellectual Property and International Trade Court (CIPITC) ruled on Monday in case Tor Por 92/2568, dismissing the case brought by three members of the Mahagitsiri family against Nestl&e",
+      "date": "Tue, 22 Dec 2026 04:14:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3376499/court-dismisses-case-against-nestlé",
+      "source": "Bangkok Post Business"
     }
   ],
   "synnex_news": [
@@ -148,6 +162,16 @@
       "priority": 6
     },
     {
+      "title": "Kittipong Prasobchokchaikul Joins Synnex Thailand as Head of Human Resources Operations - hrtoday.in",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTFhM3lnSXFNajBLb3ZENU1kcXpoVHhWWW54UDNKR3BpTU9EVnMxYlJ4bVRUOWNzY1E2amcwbWdFZkR3Wk1ucHM0ZWZIWHlnVkN3RzBXMTdSSzlLYl9NbXhFRXBHcXRmWTlRTTVpUmkySUUyRzdITEd3RzJ0cFlnX3BJTXd2RFJVZE5Gb2k4ZXBVVGZKZnh1S01KemNhSmxoY3cwUWhIZ2pGQ2c?oc=5\" target=\"_bla",
+      "date": "Thu, 02 May 2024 18:54:14 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTFhM3lnSXFNajBLb3ZENU1kcXpoVHhWWW54UDNKR3BpTU9EVnMxYlJ4bVRUOWNzY1E2amcwbWdFZkR3Wk1ucHM0ZWZIWHlnVkN3RzBXMTdSSzlLYl9NbXhFRXBHcXRmWTlRTTVpUmkySUUyRzdITEd3RzJ0cFlnX3BJTXd2RFJVZE5Gb2k4ZXBVVGZKZnh1S01KemNhSmxoY3cwUWhIZ2pGQ2c?oc=5",
+      "source": "Google News EN",
+      "category": "general",
+      "trusted": false,
+      "priority": 6
+    },
+    {
       "title": "HUAWEI eKit Joins Hands with Distribution Partners to Explore Unlimited Opportunities in Thailand SME market - Huawei Enterprise",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQUExVWWNHMzNQeVNJMjMwWkVoMHkwdWtsTjVPOEpNaVptRTZMY3VnVVNYeWdjdnFJRGNrUk9BNTNOOWczOUhRcTVSM21DRU9uMW9nT1A5LU55aWVHRG5ScnI4aXBBY2xCaXAzZDc4ZnVIb0tUT1NwVjYyTWt3aTN5RnByUQ?oc=5\" target=\"_blank\">HUAWEI eKit Joins Hands with Distribution Partner",
       "date": "Wed, 08 Nov 2023 08:00:00 GMT",
@@ -168,16 +192,6 @@
       "priority": 6
     },
     {
-      "title": "SYNNEX and COPPERWIRED launches SE Asia’s first Nintendo store at Siam Paragon - Thaiger",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlZxWGFoMjBUYUxZQ1RyZ1QxOXltZGExYlhrcjYyemlhTExOMmo5RHBJVG93Mi1HWmZjNTh0RjFzTElXN0x3ZVVSRFNObkVGX0haUWQyVUVHX3lXWWRQdTRCTlFfX1Y5Vmt5Y0lKT1NrZTNtSHBDUTJCU2Z2NG9VMkJDMWF0S2JJRnpZb2tlVTdZV0RUU290dDEwMDM3NTVwM3RXV3BvczJmV3NjS0tjckhzdFBmWUk?oc",
-      "date": "Mon, 25 Nov 2024 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlZxWGFoMjBUYUxZQ1RyZ1QxOXltZGExYlhrcjYyemlhTExOMmo5RHBJVG93Mi1HWmZjNTh0RjFzTElXN0x3ZVVSRFNObkVGX0haUWQyVUVHX3lXWWRQdTRCTlFfX1Y5Vmt5Y0lKT1NrZTNtSHBDUTJCU2Z2NG9VMkJDMWF0S2JJRnpZb2tlVTdZV0RUU290dDEwMDM3NTVwM3RXV3BvczJmV3NjS0tjckhzdFBmWUk?oc=5",
-      "source": "Google News EN",
-      "category": "general",
-      "trusted": false,
-      "priority": 6
-    },
-    {
       "title": "Synnex Thailand Raises the Bar for IT Distributors with Huawei as its Trusted Partner for Digital Transformation - Huawei Enterprise",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3ROM21VSHhkZ2R0U0ZYTWlFS0hES2kwNERCRjZWaUlRZ2h3XzdiV2dKRkg0OXVfRXJPN1R1Y0dheWwxR0lLNlF5OTZRbGJLX3lXd3NRdlRISUlDZ0FrOVEzUV82XzlrQ2hKOHhZQTJrZWpSTnNxX3I2enYtcFozaGFLT3J4OEhkM3k3YWFkRHZ1Nzh1d1RwdTM0RVJDamtnbEtrZA?oc=5\" target=\"_blank\">Synne",
       "date": "Fri, 24 Dec 2021 16:50:21 GMT",
@@ -188,14 +202,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 22/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Manual] ไม่สามารถดึงข่าวอัตโนมัติได้",
+  "claude_prompt": "CFO FX Brief 22/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Thai bourse preps new investment landscape\n- [Bangkok Post Business] Berli Jucker to spend B12bn on expansion\n- [Bangkok Post Business] Court dismisses case against Nestlé",
   "stats": {
-    "fx_news_count": 1,
+    "fx_news_count": 3,
     "synnex_news_count": 17,
     "data_sources": [
+      "Google News EN",
       "Google News TH",
-      "Manual",
-      "Google News EN"
+      "Bangkok Post Business"
     ]
   }
 }
