@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 12:19:30 BKK",
+  "last_updated": "2026-12-23 16:38:58 BKK",
   "rate": {
     "date": "2026-12-23",
     "buying": 0,
@@ -13,13 +13,6 @@
       "description": "Thai-Japanese joint venture Saha Tokyu Corporation is proceeding with two hotel projects in Bangkok and Chon Buri, scheduled to open in 2027 and 2028, respectively, with a combined investment of 3.44",
       "date": "Wed, 23 Dec 2026 08:09:00 +0700",
       "link": "https://www.bangkokpost.com/business/general/3377339/saha-tokyu-lines-up-hotels-in-bangkok-and-chon-buri",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "New Year tourism spending to hit B20.4bn",
-      "description": "Tourism spending during the New Year holiday is expected to reach 20.4 billion baht, driven by at least five large countdown events nationwide, including a major celebration in Ayutthaya, according to",
-      "date": "Wed, 23 Dec 2026 06:22:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3377458/new-year-tourism-spending-to-hit-b204bn",
       "source": "Bangkok Post Business"
     }
   ],
@@ -185,16 +178,6 @@
       "priority": 6
     },
     {
-      "title": "Southeast Asia’s First Nintendo Authorised Store Opens - Bangkok Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWpVMmYtLUU3bTZYeVZUS2tLTk9JLXBaSHJ4UWRIdlBSeW1QVzlqYWNIcTBlV2lEck80ak41X1hlaDd3R29BeDBRUGFEVlZObkIxbEpfTmJmY3FyVXhiWjJjb1N6cDVHbDhJZHJUZWZJMV9pMmFJQVBaTENBbU9WODZ2NEJNYjZDUmpQS0hfTm0tb0dQdXFEdUZsc1ZtUnFERXJNdQ?oc=5\" target=\"_blank\">South",
-      "date": "Fri, 22 Nov 2024 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWpVMmYtLUU3bTZYeVZUS2tLTk9JLXBaSHJ4UWRIdlBSeW1QVzlqYWNIcTBlV2lEck80ak41X1hlaDd3R29BeDBRUGFEVlZObkIxbEpfTmJmY3FyVXhiWjJjb1N6cDVHbDhJZHJUZWZJMV9pMmFJQVBaTENBbU9WODZ2NEJNYjZDUmpQS0hfTm0tb0dQdXFEdUZsc1ZtUnFERXJNdQ?oc=5",
-      "source": "Google News EN",
-      "category": "general",
-      "trusted": false,
-      "priority": 6
-    },
-    {
       "title": "Synnex Thailand Raises the Bar for IT Distributors with Huawei as its Trusted Partner for Digital Transformation - Huawei Enterprise",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3ROM21VSHhkZ2R0U0ZYTWlFS0hES2kwNERCRjZWaUlRZ2h3XzdiV2dKRkg0OXVfRXJPN1R1Y0dheWwxR0lLNlF5OTZRbGJLX3lXd3NRdlRISUlDZ0FrOVEzUV82XzlrQ2hKOHhZQTJrZWpSTnNxX3I2enYtcFozaGFLT3J4OEhkM3k3YWFkRHZ1Nzh1d1RwdTM0RVJDamtnbEtrZA?oc=5\" target=\"_blank\">Synne",
       "date": "Fri, 24 Dec 2021 16:50:21 GMT",
@@ -205,14 +188,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 23/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Saha Tokyu lines up hotels  in Bangkok and Chon Buri\n- [Bangkok Post Business] New Year tourism spending to hit B20.4bn",
+  "claude_prompt": "CFO FX Brief 23/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Saha Tokyu lines up hotels  in Bangkok and Chon Buri",
   "stats": {
-    "fx_news_count": 2,
-    "synnex_news_count": 18,
+    "fx_news_count": 1,
+    "synnex_news_count": 17,
     "data_sources": [
-      "Google News EN",
+      "Google News TH",
       "Bangkok Post Business",
-      "Google News TH"
+      "Google News EN"
     ]
   }
 }
