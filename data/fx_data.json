@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24 18:03:03 BKK",
+  "last_updated": "2026-12-25 00:35:06 BKK",
   "rate": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "buying": 0,
     "selling": 0,
     "mid": 0,
@@ -208,14 +208,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 24/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] American Airlines offers passengers B271,000 to deplane Shanghai-bound flight",
+  "claude_prompt": "CFO FX Brief 25/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] American Airlines offers passengers B271,000 to deplane Shanghai-bound flight",
   "stats": {
     "fx_news_count": 1,
     "synnex_news_count": 19,
     "data_sources": [
       "Google News TH",
-      "Google News EN",
-      "Bangkok Post Business"
+      "Bangkok Post Business",
+      "Google News EN"
     ]
   }
 }
