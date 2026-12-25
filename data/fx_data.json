@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 00:35:06 BKK",
+  "last_updated": "2026-12-25 12:08:24 BKK",
   "rate": {
     "date": "2026-12-25",
     "buying": 0,
@@ -9,10 +9,38 @@
   },
   "news": [
     {
-      "title": "American Airlines offers passengers B271,000 to deplane Shanghai-bound flight",
-      "description": "American Airlines' generous US$8,000 (271,000 baht) compensation for passengers on an oversold Shanghai-bound flight has renewed calls from Chinese travellers for more vigorous consumer protection by",
-      "date": "Thu, 24 Dec 2026 11:54:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3378197/american-airlines-offers-passengers-b271000-to-deplane-shanghaibound-flight",
+      "title": "UOBKH targets wealth management growth",
+      "description": "The Thai unit of UOB Kay Hian plans to expand its wealth management business and is seeking a private fund management licence as well as acquisitions of smaller securities firms to broaden its retail",
+      "date": "Fri, 25 Dec 2026 09:10:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3378428/uobkh-targets-wealth-management-growth",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Outlays on foreign content tally B55bn",
+      "description": "SCB Economic Intelligence Center (EIC), the research arm of Siam Commercial Bank, expects Thailand's spending on foreign digital services and content to reach 54.7 billion baht this year, in line with",
+      "date": "Fri, 25 Dec 2026 08:04:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3378473/outlays-on-foreign-content-tally-b55bn",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Thai hospitals target more lucrative foreign markets",
+      "description": "Thai hospitals are aggressively targeting overseas markets with high purchasing power that face domestic healthcare bottlenecks such as China for fertility and anti-ageing treatment, maintaining the c",
+      "date": "Fri, 25 Dec 2026 06:51:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3378470/thai-hospitals-target-more-lucrative-foreign-markets",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "New Year spending forecast to hit B118bn",
+      "description": "Spending by Thais during the New Year holiday is forecast to reach 118 billion baht, a seven-year high and a 5.4% increase from 112 billion last year, according to the University of the Thai Chamber o",
+      "date": "Fri, 25 Dec 2026 06:47:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3378377/new-year-spending-forecast-to-hit-b118bn",
+      "source": "Bangkok Post Business"
+    },
+    {
+      "title": "Ministry predicts revival for tourism next year",
+      "description": "Thai tourism is expected to recover from this year's contraction in 2027, as the Tourism and Sports Ministry targets an additional 90 billion baht in revenue from foreign visitors, while domestic tour",
+      "date": "Fri, 25 Dec 2026 06:33:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3378440/ministry-predicts-revival-for-tourism-next-year",
       "source": "Bangkok Post Business"
     }
   ],
@@ -208,14 +236,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 25/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] American Airlines offers passengers B271,000 to deplane Shanghai-bound flight",
+  "claude_prompt": "CFO FX Brief 25/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] UOBKH targets wealth management growth\n- [Bangkok Post Business] Outlays on foreign content tally B55bn\n- [Bangkok Post Business] Thai hospitals target more lucrative foreign markets\n- [Bangkok Post Business] New Year spending forecast to hit B118bn\n- [Bangkok Post Business] Ministry predicts revival for tourism next year",
   "stats": {
-    "fx_news_count": 1,
+    "fx_news_count": 5,
     "synnex_news_count": 19,
     "data_sources": [
       "Google News TH",
-      "Bangkok Post Business",
-      "Google News EN"
+      "Google News EN",
+      "Bangkok Post Business"
     ]
   }
 }
