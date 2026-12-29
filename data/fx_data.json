@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 04:24:03 BKK",
+  "last_updated": "2026-12-29 13:26:35 BKK",
   "rate": {
     "date": "2026-12-29",
     "buying": 0,
@@ -9,31 +9,17 @@
   },
   "news": [
     {
-      "title": "Delta Electronics to invest B13.6bn in Samut Prakan expansion",
-      "description": "The Thai government has approved investment incentives for Taiwan-based Delta Electronics to invest more than 13.6 billion baht in expanding its manufacturing base in Samut Prakan province.",
-      "date": "Mon, 28 Dec 2026 16:07:00 +0700",
-      "link": "https://www.bangkokpost.com/business/investment/3379363/delta-electronics-to-invest-b136bn-in-samut-prakan-expansion",
+      "title": "Association mulls insurance debt buyout",
+      "description": "The Thai General Insurance Association (TGIA) is proposing a debt purchase scheme backed by 20-25 billion baht in funding from life and non-life insurers, which aims to accelerate repayments to credit",
+      "date": "Tue, 29 Dec 2026 08:07:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3379577/association-mulls-insurance-debt-buyout",
       "source": "Bangkok Post Business"
     },
     {
-      "title": "Dollar may trip up bears again in 2027",
-      "description": "NEW YORK: The dollar wrong-footed investors in 2026. It may do so again.",
-      "date": "Mon, 28 Dec 2026 07:13:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3379205/dollar-may-trip-up-bears-again-in-2027",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Gold weakens as US inflation keeps rate hikes in play",
-      "description": "Gold prices fell last week despite a Christmas Eve bounce, as persistent US inflation concerns fuelled worries about more Federal Reserve interest rate increases.",
-      "date": "Mon, 28 Dec 2026 07:04:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3379208/gold-weakens-as-us-inflation-keeps-rate-hikes-in-play",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Crypto industry prepares for next phase",
-      "description": "This year cryptocurrency stopped being a side rail, with stablecoins being used for payment, tokenised assets entering portfolios, and institutions moving from watching to building, according to the S",
-      "date": "Mon, 28 Dec 2026 06:34:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3379274/crypto-industry-prepares-for-next-phase",
+      "title": "Ramen eateries set to thrive amid growing competition",
+      "description": "Ramen is driving growth for the next phase of Thailand's Japanese restaurant evolution, as operators seek opportunities across both mass market and premium segments.",
+      "date": "Tue, 29 Dec 2026 07:16:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3379568/ramen-eateries-set-to-thrive-amid-growing-competition",
       "source": "Bangkok Post Business"
     }
   ],
@@ -179,16 +165,6 @@
       "priority": 6
     },
     {
-      "title": "Technical Analysis of Synnex (Thailand) Public Co., Ltd. (SET:SYNEX) - TradingView",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0bFpoRWUxTmxxcE9IQTMyaVk0R3ZwTm94UERraXNsbkx0T3U3Z3VzbF9OZ0VqQVE4YnkyVS1EQ2xHSm5oS1YxT0p4QXdjOFZ0RDM4QVhwcEpmX1ljMDRuekVIVUt3YUxO?oc=5\" target=\"_blank\">Technical Analysis of Synnex (Thailand) Public Co., Ltd. (SET:SYNEX)</a>&nbsp;&nbsp;<fo",
-      "date": "Sat, 18 Aug 2018 10:54:44 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0bFpoRWUxTmxxcE9IQTMyaVk0R3ZwTm94UERraXNsbkx0T3U3Z3VzbF9OZ0VqQVE4YnkyVS1EQ2xHSm5oS1YxT0p4QXdjOFZ0RDM4QVhwcEpmX1ljMDRuekVIVUt3YUxO?oc=5",
-      "source": "Google News EN",
-      "category": "general",
-      "trusted": false,
-      "priority": 6
-    },
-    {
       "title": "Synnex (Thailand) - Automated Storage and Retrieval System | NTU Entrepreneurship Academy | NTU Singapore - Nanyang Technological University - NTU Singapore",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2gzQzlvZHFUbXUxY1BpbjZ2enQ0aXdnWGxOZVdVczFJMGVvWUlMNE5uVXZtR1lUZVc1akFMVU1CRDBJb0tXS0stZjZ4VHJRNkZtd1AtUkR6cDZiLVlONzdyUlJiR0Z5X0xDMU0wRXBMZW9fNmk4R0lZRm9LTGw0VV93dXpXN3I2MmJxSFdLa3VIczE4MzNVRE5yWjR2alVrWUFEay1xVFFoWHBhX1c1YllMQ3UySlE?oc",
       "date": "Tue, 17 Nov 2020 08:00:00 GMT",
@@ -239,14 +215,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 29/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Delta Electronics to invest B13.6bn in Samut Prakan expansion\n- [Bangkok Post Business] Dollar may trip up bears again in 2027\n- [Bangkok Post Business] Gold weakens as US inflation keeps rate hikes in play\n- [Bangkok Post Business] Crypto industry prepares for next phase",
+  "claude_prompt": "CFO FX Brief 29/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Association mulls insurance debt buyout\n- [Bangkok Post Business] Ramen eateries set to thrive amid growing competition",
   "stats": {
-    "fx_news_count": 4,
-    "synnex_news_count": 20,
+    "fx_news_count": 2,
+    "synnex_news_count": 19,
     "data_sources": [
-      "Bangkok Post Business",
+      "Google News EN",
       "Google News TH",
-      "Google News EN"
+      "Bangkok Post Business"
     ]
   }
 }
