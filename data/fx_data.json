@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 17:23:15 BKK",
+  "last_updated": "2026-12-30 18:25:49 BKK",
   "rate": {
     "date": "2026-12-30",
     "buying": 0,
@@ -9,11 +9,11 @@
   },
   "news": [
     {
-      "title": "ไม่สามารถดึงข่าวอัตโนมัติได้",
-      "description": "กรุณาตรวจสอบข่าว FX จาก Reuters หรือ Bangkok Post",
-      "date": "2026-12-30 17:23",
-      "link": "https://www.reuters.com/markets/currencies/",
-      "source": "Manual"
+      "title": "Thai stock market Asia’s fourth-best performer in 2026",
+      "description": "The Stock Exchange of Thailand has ended 2026 as the fourth-best performing market in Asia, with a year-on-year gain of 18.1% marking the first increase since 2022.",
+      "date": "Wed, 30 Dec 2026 17:40:00 +0700",
+      "link": "https://www.bangkokpost.com/business/general/3379979/thai-stock-market-asias-fourthbest-performer-in-2026",
+      "source": "Bangkok Post Business"
     }
   ],
   "synnex_news": [
@@ -208,14 +208,14 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 30/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Manual] ไม่สามารถดึงข่าวอัตโนมัติได้",
+  "claude_prompt": "CFO FX Brief 30/12/2026 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Thai stock market Asia’s fourth-best performer in 2026",
   "stats": {
     "fx_news_count": 1,
     "synnex_news_count": 19,
     "data_sources": [
-      "Manual",
+      "Google News TH",
       "Google News EN",
-      "Google News TH"
+      "Bangkok Post Business"
     ]
   }
 }
