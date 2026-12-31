@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 17:18:15 BKK",
+  "last_updated": "2026-12-31 18:44:35 BKK",
   "rate": {
     "date": "2026-12-31",
     "buying": 0,
@@ -213,9 +213,9 @@
     "fx_news_count": 1,
     "synnex_news_count": 19,
     "data_sources": [
-      "Google News EN",
       "Bangkok Post Business",
-      "Google News TH"
+      "Google News TH",
+      "Google News EN"
     ]
   }
 }
