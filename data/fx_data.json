@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 12:34:28 BKK",
+  "last_updated": "2026-12-31 17:18:15 BKK",
   "rate": {
     "date": "2026-12-31",
     "buying": 0,
@@ -38,16 +38,6 @@
       "priority": 5
     },
     {
-      "title": "SYNEX เปิด `Nintendo Authorized Store by SYNNEX` แห่งแรกในอาเซียน หวังยอดขายปีหน้า 1,000 ลบ. - efin.finance",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucXJmM1Nic0JnejZFT0czUlRUSXpnaEhDUDBRWnRRWDFwd3VoUktDZDBSa0Fmb1RTdng0V1FuV0xocmtaLXJkVTJVVWYwbjRMYmRnMTI1WnlucHJyb0k2NE1B?oc=5\" target=\"_blank\">SYNEX เปิด `Nintendo Authorized Store by SYNNEX` แห่งแรกในอาเซียน หวังยอดขายปีหน้า 1,000 ลบ.</a",
-      "date": "Thu, 21 Nov 2024 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucXJmM1Nic0JnejZFT0czUlRUSXpnaEhDUDBRWnRRWDFwd3VoUktDZDBSa0Fmb1RTdng0V1FuV0xocmtaLXJkVTJVVWYwbjRMYmRnMTI1WnlucHJyb0k2NE1B?oc=5",
-      "source": "Google News TH",
-      "category": "general",
-      "trusted": false,
-      "priority": 5
-    },
-    {
       "title": "SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ.ย.นี้ ห้ามพลาด ส่องไฮไลท์สินค้าสุดว้าวกับส่วนลดมากกว่า 90% - Thaimobilecenter",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1RObGJXQV8tMENLYkdFc3hlNjh4aFlZRVZrNEEzel9UVGJSVWhSV3hWcVlvOGctNFNWRHRjemZscmxZLTNDa25zSzNkUk9ZM2c0WV9hSy14RjY2OXB1U0MwV2pJNnR5bjVEakI0bzhwaHZUaDJyRjFTQ1I1S0xoV1kwMFR5M1k?oc=5\" target=\"_blank\">SYNNEX Clearance Fair 2022 มาแล้ว!!! 18-19 พ",
       "date": "Wed, 16 Nov 2022 08:00:00 GMT",
@@ -62,6 +52,16 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5\" target=\"_blank\">ซินเน็คฯ กางแผนธุรกิจในงาน “SYNNEX PARTNER CONNECT 2024”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">posttoday</font>",
       "date": "Tue, 24 Sep 2024 07:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZNHc2MFVmV0VtOVBQYVFwRk9oNFhwS2xKNkNYckJ4dzRjYlNlRkN3SjBLcHQ2U3lUcURRUk9xMHZzbnQtOWwzbklHaEFYYV8tekE?oc=5",
+      "source": "Google News TH",
+      "category": "general",
+      "trusted": false,
+      "priority": 5
+    },
+    {
+      "title": "Synnex เปิดตัว S-GEAR เน้นเรื่องของความง่ายและ Gadget คุณภาพดีราคาไม่แรง - Sanook",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tYXFmUlA2V0l1MXQ2Ym55cWlzdzVBZWRhdFVOMThsc29KdDBjWHRMNlFzQ01CN3laMkhjV1k4bnNaSFdRSjE0N2pIdmhsLW8?oc=5\" target=\"_blank\">Synnex เปิดตัว S-GEAR เน้นเรื่องของความง่ายและ Gadget คุณภาพดีราคาไม่แรง</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sanook</fo",
+      "date": "Tue, 22 Mar 2022 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tYXFmUlA2V0l1MXQ2Ym55cWlzdzVBZWRhdFVOMThsc29KdDBjWHRMNlFzQ01CN3laMkhjV1k4bnNaSFdRSjE0N2pIdmhsLW8?oc=5",
       "source": "Google News TH",
       "category": "general",
       "trusted": false,
@@ -214,8 +214,8 @@
     "synnex_news_count": 19,
     "data_sources": [
       "Google News EN",
-      "Google News TH",
-      "Bangkok Post Business"
+      "Bangkok Post Business",
+      "Google News TH"
     ]
   }
 }
