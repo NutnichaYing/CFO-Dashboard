@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 01:29:49 BKK",
+  "last_updated": "2027-01-01 12:54:52 BKK",
   "rate": {
     "date": "2027-01-01",
     "buying": 0,
@@ -13,13 +13,6 @@
       "description": "LONDON - Stock markets struggled for direction on Thursday while oil prices jumped on the last day of a rollercoaster year marked by booming AI investments, geopolitical crises and higher interest rat",
       "date": "Thu, 31 Dec 2026 20:45:00 +0700",
       "link": "https://www.bangkokpost.com/business/general/3380211/oil-surges-on-iran-worries-stocks-struggle-at-yearend",
-      "source": "Bangkok Post Business"
-    },
-    {
-      "title": "Thai stock market Asia’s fourth-best performer in 2026",
-      "description": "The Stock Exchange of Thailand has ended 2026 as the fourth-best performing market in Asia, with a year-on-year gain of 18.1% marking the first increase since 2022.",
-      "date": "Wed, 30 Dec 2026 17:40:00 +0700",
-      "link": "https://www.bangkokpost.com/business/general/3379979/thai-stock-market-asias-fourthbest-performer-in-2026",
       "source": "Bangkok Post Business"
     }
   ],
@@ -215,13 +208,13 @@
       "priority": 6
     }
   ],
-  "claude_prompt": "CFO FX Brief 01/01/2027 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Oil surges on Iran worries, stocks struggle at year-end\n- [Bangkok Post Business] Thai stock market Asia’s fourth-best performer in 2026",
+  "claude_prompt": "CFO FX Brief 01/01/2027 | Rate: 0 | vs Budget: +0.00\n\nNews:\n- [Bangkok Post Business] Oil surges on Iran worries, stocks struggle at year-end",
   "stats": {
-    "fx_news_count": 2,
+    "fx_news_count": 1,
     "synnex_news_count": 19,
     "data_sources": [
-      "Google News EN",
       "Google News TH",
+      "Google News EN",
       "Bangkok Post Business"
     ]
   }
